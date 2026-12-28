@@ -1,0 +1,10 @@
+{
+  "name": "Gamerville Explore",
+  "version": "1.2.5",
+  "description": "This modpack, centered on the Create mod, combines intricate engineering and imaginative exploration, inviting players to craft ingenious mechanisms and embark on breathtaking adventures in a boundless world of wonder.",
+  "author": "Riggyz",
+  "overrides": [
+    "config"
+  ],
+  "export_server_side_projects_to_client": true
+}

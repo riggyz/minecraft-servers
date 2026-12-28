@@ -1,0 +1,12 @@
+{
+  "name": "GamerVille",
+  "version": "1.0.5",
+  "description": "A modpack for the Gamers!",
+  "author": "Riggyz",
+  "overrides": [
+    "config",
+    "resources",
+    "scripts"
+  ],
+  "export_server_side_projects_to_client": true
+}

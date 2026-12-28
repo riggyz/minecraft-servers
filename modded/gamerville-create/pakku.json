@@ -1,0 +1,10 @@
+{
+  "name": "Gamerville Create",
+  "version": "1.5.0",
+  "description": "Introducing an immersive Minecraft modpack built around the incredible Create mod, offering a rich and captivating experience where players can unleash their creativity and engineering skills in a world of endless possibilities.",
+  "author": "Riggyz",
+  "overrides": [
+    "config"
+  ],
+  "export_server_side_projects_to_client": true
+}

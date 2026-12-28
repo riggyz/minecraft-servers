@@ -1,0 +1,11 @@
+{
+  "name": "Gamerville Reborn",
+  "version": "1.1.2",
+  "description": "A modpack built from the ground up for a relaxing time with a chance of adventure.",
+  "author": "Riggyz",
+  "overrides": [
+    "config",
+    "scripts"
+  ],
+  "export_server_side_projects_to_client": true
+}
