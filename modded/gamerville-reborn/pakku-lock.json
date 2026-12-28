@@ -1,0 +1,5407 @@
+{
+  "target": "curseforge",
+  "mc_versions": [
+    "1.12.2"
+  ],
+  "loaders": {
+    "forge": "14.23.5.2855"
+  },
+  "projects": [
+    {
+      "pakku_id": "o2YBN6vWZ2L7jP59",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "ai-improvements"
+      },
+      "name": {
+        "curseforge": "AI Improvements: Performance Tuning"
+      },
+      "id": {
+        "curseforge": "233019"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "AIImprovements-1.12-0.0.1b3.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2450/734/AIImprovements-1.12-0.0.1b3.jar",
+          "id": "2450734",
+          "parent_id": "233019",
+          "hashes": {
+            "sha1": "ef4b64cd4fc10522ead1f659b81e471af455c3fe",
+            "md5": "b7530d2707a004353219ac8beceec173"
+          },
+          "required_dependencies": [],
+          "size": 7266,
+          "date_published": "2017-07-14T20:57:31.827Z"
+        }
+      ],
+      "side": "SERVER"
+    },
+    {
+      "pakku_id": "txQGIFcdCDRFdR1n",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "actually-additions"
+      },
+      "name": {
+        "curseforge": "Actually Additions"
+      },
+      "id": {
+        "curseforge": "228404"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ActuallyAdditions-1.12.2-r152.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3117/927/ActuallyAdditions-1.12.2-r152.jar",
+          "id": "3117927",
+          "parent_id": "228404",
+          "hashes": {
+            "sha1": "6e5f7deda0d3cf196b38f57eb60ef18a85b0ca2d",
+            "md5": "4bb5c052581c729eb8a6adc60b376ec6"
+          },
+          "required_dependencies": [],
+          "size": 2958699,
+          "date_published": "2020-11-20T18:01:16.073Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "rJMSPjR6cRMW6PpB",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "actually-baubles"
+      },
+      "name": {
+        "curseforge": "Actually Baubles"
+      },
+      "id": {
+        "curseforge": "273430"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ActuallyBaubles-1.12-1.1.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2459/131/ActuallyBaubles-1.12-1.1.jar",
+          "id": "2459131",
+          "parent_id": "273430",
+          "hashes": {
+            "sha1": "f9ff7eff30f5de77a67ddf3ff965e51b1d9e0616",
+            "md5": "71b8dfb3383bf90c615ff4be27f425b7"
+          },
+          "required_dependencies": [
+            "228404",
+            "227083"
+          ],
+          "size": 11604,
+          "date_published": "2017-08-02T09:41:54.360Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "JKhxf4AE6ADmAsf5",
+      "pakku_links": [
+        "9rfp7wla8tWUbnk0"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "actuallycomputers"
+      },
+      "name": {
+        "curseforge": "ActuallyComputers"
+      },
+      "id": {
+        "curseforge": "253005"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "actuallycomputers-2.2.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3083/325/actuallycomputers-2.2.0.jar",
+          "id": "3083325",
+          "parent_id": "253005",
+          "hashes": {
+            "sha1": "3629f6c8684b7e8ef3b78bfe37d6b259b9739701",
+            "md5": "bffde9f4b27821e040f2f2a2a0cd063a"
+          },
+          "required_dependencies": [
+            "223008",
+            "228404"
+          ],
+          "size": 19323,
+          "date_published": "2020-10-16T19:25:42.980Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "tAedR09KaVPaVPZo",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "apotheosis"
+      },
+      "name": {
+        "curseforge": "Apotheosis"
+      },
+      "id": {
+        "curseforge": "313970"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Apotheosis-1.12.2-1.12.5.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2906/487/Apotheosis-1.12.2-1.12.5.jar",
+          "id": "2906487",
+          "parent_id": "313970",
+          "hashes": {
+            "sha1": "71b7f07f7608019209cf8293aac806f3a1599799",
+            "md5": "34f0b226a3c23ed5041508d54f8336a4"
+          },
+          "required_dependencies": [
+            "283644"
+          ],
+          "size": 471338,
+          "date_published": "2020-03-20T21:18:47.830Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "3UwyXBNmzCxsCE0Q",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "appleskin"
+      },
+      "name": {
+        "curseforge": "AppleSkin"
+      },
+      "id": {
+        "curseforge": "248787"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "AppleSkin-mc1.12-1.0.14.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2987/247/AppleSkin-mc1.12-1.0.14.jar",
+          "id": "2987247",
+          "parent_id": "248787",
+          "hashes": {
+            "sha1": "d798af79de48be0f00c772943e5ec5a2fb5659fa",
+            "md5": "b435860d5cfa23bc53d3b8e120be91d4"
+          },
+          "required_dependencies": [],
+          "size": 33683,
+          "date_published": "2020-06-24T05:27:04.913Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "ylpxyFqEnKzN5tWN",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "architecturecraft-tridev"
+      },
+      "name": {
+        "curseforge": "ArchitectureCraft - TridentMC Version"
+      },
+      "id": {
+        "curseforge": "277631"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "architecturecraft-1.12-3.98.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2750/633/architecturecraft-1.12-3.98.jar",
+          "id": "2750633",
+          "parent_id": "277631",
+          "hashes": {
+            "sha1": "b84097e2f7d76904333c872edeaa7749d6e10279",
+            "md5": "cc964d41fad4832a0850cf9da45d0414"
+          },
+          "required_dependencies": [],
+          "size": 921733,
+          "date_published": "2019-07-29T04:48:50.383Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "BkaeaZzeSFo0qhwx",
+      "pakku_links": [
+        "QMtRSK8vx5ECOVzn",
+        "QlFyxAPjd3RvtRI9",
+        "aw3oAgX9Xi0DVEoK"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "armory-expansion"
+      },
+      "name": {
+        "curseforge": "Armory Expansion"
+      },
+      "id": {
+        "curseforge": "293602"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "armoryexpansion-1.4.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2925/154/armoryexpansion-1.4.2.jar",
+          "id": "2925154",
+          "parent_id": "293602",
+          "hashes": {
+            "sha1": "01ee6e9bd36ddc29a12ea75ac72848089d5c3098",
+            "md5": "8f0c1e2132892c72af510f1ccfe8a688"
+          },
+          "required_dependencies": [
+            "287683",
+            "74924",
+            "74072"
+          ],
+          "size": 79038,
+          "date_published": "2020-04-09T12:30:13.803Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "NOBtdszxTRtuPVmt",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "astral-sorcery"
+      },
+      "name": {
+        "curseforge": "Astral Sorcery"
+      },
+      "id": {
+        "curseforge": "241721"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "astralsorcery-1.12.2-1.10.27.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3044/416/astralsorcery-1.12.2-1.10.27.jar",
+          "id": "3044416",
+          "parent_id": "241721",
+          "hashes": {
+            "sha1": "9fa8c82a06e0a1320087f5fa4a5ac48b6ddb75c4",
+            "md5": "c2db411b6e678c7e24035cd5c0525264"
+          },
+          "required_dependencies": [
+            "227083"
+          ],
+          "size": 25028160,
+          "date_published": "2020-08-28T19:02:41.570Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "ACQ9CnIdXKkUPQVT",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "autoreglib"
+      },
+      "name": {
+        "curseforge": "AutoRegLib"
+      },
+      "id": {
+        "curseforge": "250363"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "AutoRegLib-1.3-32.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2746/11/AutoRegLib-1.3-32.jar",
+          "id": "2746011",
+          "parent_id": "250363",
+          "hashes": {
+            "sha1": "267269ca7f1a71fb3bb35bdb8e61702a4da6263e",
+            "md5": "4e5a4b881c27b1e4502a9a16c00882ad"
+          },
+          "required_dependencies": [],
+          "size": 108306,
+          "date_published": "2019-07-22T11:42:20Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "gdNftzpIgzOfcOfJ",
+      "pakku_links": [
+        "lGTYG9uPoZ8chud7"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "avaritia-1-10"
+      },
+      "name": {
+        "curseforge": "Avaritia 1.1x"
+      },
+      "id": {
+        "curseforge": "261348"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Avaritia-1.12.2-3.3.0.37-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3143/349/Avaritia-1.12.2-3.3.0.37-universal.jar",
+          "id": "3143349",
+          "parent_id": "261348",
+          "hashes": {
+            "sha1": "7b60729ab6e144803160c955fcb1e6d695a1aba6",
+            "md5": "a4de486714f079db83119039fbe2dfa5"
+          },
+          "required_dependencies": [
+            "242818"
+          ],
+          "size": 975727,
+          "date_published": "2020-12-19T20:30:23.187Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "2eeuRrLERHNgJlhl",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "baubles"
+      },
+      "name": {
+        "curseforge": "Baubles"
+      },
+      "id": {
+        "curseforge": "227083"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Baubles-1.12-1.5.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2518/667/Baubles-1.12-1.5.2.jar",
+          "id": "2518667",
+          "parent_id": "227083",
+          "hashes": {
+            "sha1": "cb13fcfb18a9cb0cbd825fd5fe8d813c77368549",
+            "md5": "944dec4ef3fbfd4d498d94a7047af201"
+          },
+          "required_dependencies": [],
+          "size": 108450,
+          "date_published": "2018-01-10T08:23:04.200Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "4d18SoomhWzHhn50",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "bdlib"
+      },
+      "name": {
+        "curseforge": "BdLib"
+      },
+      "id": {
+        "curseforge": "70496"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "bdlib-1.14.3.12-mc1.12.2.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2518/31/bdlib-1.14.3.12-mc1.12.2.jar",
+          "id": "2518031",
+          "parent_id": "70496",
+          "hashes": {
+            "sha1": "96d4142448fe2fd1245caa4dcfde3cf73a00132d",
+            "md5": "d2b8ba08414ac12737eb5ecbf92a19d9"
+          },
+          "required_dependencies": [],
+          "size": 1962731,
+          "date_published": "2018-01-08T06:45:16.610Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "12qTp2mGTdI2WKOe",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "better-builders-wands"
+      },
+      "name": {
+        "curseforge": "Better Builder's Wands"
+      },
+      "id": {
+        "curseforge": "238403"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "BetterBuildersWands-1.12-0.11.1.245+69d0d70.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2443/194/BetterBuildersWands-1.12-0.11.1.245+69d0d70.jar",
+          "id": "2443194",
+          "parent_id": "238403",
+          "hashes": {
+            "sha1": "b90b6fdb6efd15cb376303da90a6632534e642ff",
+            "md5": "64763e14d31cdc21cedd4c4e85fbec73"
+          },
+          "required_dependencies": [],
+          "size": 75709,
+          "date_published": "2017-06-29T11:16:40.930Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "ScPL5UmDb1LrQ0mh",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "betterfps"
+      },
+      "name": {
+        "curseforge": "BetterFps"
+      },
+      "id": {
+        "curseforge": "229876"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "BetterFps-1.4.8.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2483/393/BetterFps-1.4.8.jar",
+          "id": "2483393",
+          "parent_id": "229876",
+          "hashes": {
+            "sha1": "245235d5c67daff00ee658ee1f88ae8c3e4584b8",
+            "md5": "d36f4d3c0f96e99a9a1ad2e8eeda1fc4"
+          },
+          "required_dependencies": [],
+          "size": 155196,
+          "date_published": "2017-09-24T01:00:21.883Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "4enUG7knTBveJYz8",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "bibliocraft"
+      },
+      "name": {
+        "curseforge": "BiblioCraft"
+      },
+      "id": {
+        "curseforge": "228027"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "BiblioCraft[v2.4.5][MC1.12.2].jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2574/880/BiblioCraft[v2.4.5][MC1.12.2].jar",
+          "id": "2574880",
+          "parent_id": "228027",
+          "hashes": {
+            "sha1": "74d9f70c5fead2c17054953fae26af8d9fb7fd84",
+            "md5": "5b9f1a1543a1fdf687fe4761e3d63ed4"
+          },
+          "required_dependencies": [],
+          "size": 5122856,
+          "date_published": "2018-06-21T05:37:00.907Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "twqEl7tgcov77faK",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "bigger-packets-please"
+      },
+      "name": {
+        "curseforge": "Bigger Packets Please"
+      },
+      "id": {
+        "curseforge": "309110"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "biggerpacketsplz-since1.8-1.2.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2655/843/biggerpacketsplz-since1.8-1.2.jar",
+          "id": "2655843",
+          "parent_id": "309110",
+          "hashes": {
+            "sha1": "423efbeefbfe4ca632b3bcd6b866c466efa98f8f",
+            "md5": "9eb9e24f569cc1e99226b1a7b6d477b1"
+          },
+          "required_dependencies": [],
+          "size": 30678,
+          "date_published": "2019-01-03T23:12:49.353Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "NbcrPIRxrdMkIkrT",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "binnies-mods"
+      },
+      "name": {
+        "curseforge": "Binnie's Mods"
+      },
+      "id": {
+        "curseforge": "223525"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "binnie-mods-1.12.2-2.5.1.203.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "alpha",
+          "url": "https://edge.forgecdn.net/files/2916/129/binnie-mods-1.12.2-2.5.1.203.jar",
+          "id": "2916129",
+          "parent_id": "223525",
+          "hashes": {
+            "sha1": "0d18b1080a7dd035d6e7da6a43bb5d69c3d4591b",
+            "md5": "8bc1a0ca53d9ceca7a9ba91a6d75406e"
+          },
+          "required_dependencies": [
+            "59751"
+          ],
+          "size": 5857998,
+          "date_published": "2020-03-30T00:15:40.653Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "jFrpjQq6s3UA4Fak",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "biomes-o-plenty"
+      },
+      "name": {
+        "curseforge": "Biomes O' Plenty"
+      },
+      "id": {
+        "curseforge": "220318"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "BiomesOPlenty-1.12.2-7.0.1.2441-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2715/506/BiomesOPlenty-1.12.2-7.0.1.2441-universal.jar",
+          "id": "2715506",
+          "parent_id": "220318",
+          "hashes": {
+            "sha1": "8019030382611845de4a0a755ec7e09998a5b272",
+            "md5": "61fcc4ffff205ca261e61d6772debc4d"
+          },
+          "required_dependencies": [],
+          "size": 4696621,
+          "date_published": "2019-05-25T08:04:08.873Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "UwpDpujtAH4dH57k",
+      "pakku_links": [
+        "Nd6fJWIhTcZBlbRp"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "blood-magic"
+      },
+      "name": {
+        "curseforge": "Blood Magic "
+      },
+      "id": {
+        "curseforge": "224791"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "BloodMagic-1.12.2-2.4.3-105.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2822/288/BloodMagic-1.12.2-2.4.3-105.jar",
+          "id": "2822288",
+          "parent_id": "224791",
+          "hashes": {
+            "sha1": "541b63338663dbeb5fc818608a70ad3fff129177",
+            "md5": "90f67913247c8cf549836d724efc87fc"
+          },
+          "required_dependencies": [
+            "228832"
+          ],
+          "size": 7208594,
+          "date_published": "2019-11-05T02:57:25.840Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "O7YhfLpjxrb69uuj",
+      "pakku_links": [
+        "2eeuRrLERHNgJlhl"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "botania"
+      },
+      "name": {
+        "curseforge": "Botania"
+      },
+      "id": {
+        "curseforge": "225643"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Botania r1.10-363.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2846/950/Botania r1.10-363.jar",
+          "id": "2846950",
+          "parent_id": "225643",
+          "hashes": {
+            "sha1": "54b0b10d5a01a17dba2b50d2104f2ff970c98f84",
+            "md5": "5ba76d3db9345fa9e398523bddda59f3"
+          },
+          "required_dependencies": [
+            "227083"
+          ],
+          "size": 13814617,
+          "date_published": "2019-12-22T18:40:54.207Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "lNpcpebIiXHvlgea",
+      "pakku_links": [
+        "lGTYG9uPoZ8chud7"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "brandons-core"
+      },
+      "name": {
+        "curseforge": "Brandon's Core"
+      },
+      "id": {
+        "curseforge": "231382"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "BrandonsCore-1.12.2-2.4.19.214-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3051/539/BrandonsCore-1.12.2-2.4.19.214-universal.jar",
+          "id": "3051539",
+          "parent_id": "231382",
+          "hashes": {
+            "sha1": "e1971bd2b1235e3970d7be4e71dd976e16e885ff",
+            "md5": "fde359e271e6d55975921a12a6d4fc0f"
+          },
+          "required_dependencies": [
+            "242818",
+            "270789"
+          ],
+          "size": 828580,
+          "date_published": "2020-09-07T12:38:19.223Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "16iRfD3NTJFE29Cm",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "cc-tweaked"
+      },
+      "name": {
+        "curseforge": "CC: Tweaked"
+      },
+      "id": {
+        "curseforge": "282001"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "cc-tweaked-1.12.2-1.89.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2992/872/cc-tweaked-1.12.2-1.89.2.jar",
+          "id": "2992872",
+          "parent_id": "282001",
+          "hashes": {
+            "sha1": "f35510b6117ef0e69211440e6c7a64be7eb28590",
+            "md5": "cf075ec4f281ed5c510a96a91299927b"
+          },
+          "required_dependencies": [],
+          "size": 1815047,
+          "date_published": "2020-06-30T10:11:35.520Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "rBvDiX8HRFm5UY3l",
+      "pakku_links": [
+        "lGTYG9uPoZ8chud7"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "chicken-chunks-1-8"
+      },
+      "name": {
+        "curseforge": "Chicken Chunks 1.8.+"
+      },
+      "id": {
+        "curseforge": "243883"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ChickenChunks-1.12.2-2.4.2.74-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2755/785/ChickenChunks-1.12.2-2.4.2.74-universal.jar",
+          "id": "2755785",
+          "parent_id": "243883",
+          "hashes": {
+            "sha1": "68a2c2291477782fee4655e26227cc40fcda7067",
+            "md5": "f6bf337a09fcfa19aedc840f19cac222"
+          },
+          "required_dependencies": [
+            "242818"
+          ],
+          "size": 134367,
+          "date_published": "2019-08-06T08:45:17.153Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "iozTIqNs8YiGkLjk",
+      "pakku_links": [
+        "yox46ZEI98Q7EsWU"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "chisel"
+      },
+      "name": {
+        "curseforge": "Chisel"
+      },
+      "id": {
+        "curseforge": "235279"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Chisel-MC1.12.2-1.0.2.45.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2915/375/Chisel-MC1.12.2-1.0.2.45.jar",
+          "id": "2915375",
+          "parent_id": "235279",
+          "hashes": {
+            "sha1": "d378cee9195841ea78bb9800f543d718ef2c60ef",
+            "md5": "54afc298f94e708f0e1cdf399200b2cb"
+          },
+          "required_dependencies": [
+            "267602"
+          ],
+          "size": 4755282,
+          "date_published": "2020-03-29T00:30:18.877Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "8Is1IgiC50iSsXUw",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "chisels-bits"
+      },
+      "name": {
+        "curseforge": "Chisels & Bits - For Forge"
+      },
+      "id": {
+        "curseforge": "231095"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "chiselsandbits-14.33.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2720/655/chiselsandbits-14.33.jar",
+          "id": "2720655",
+          "parent_id": "231095",
+          "hashes": {
+            "sha1": "0e6f159254e6899651087e5b1464bac91698d1d3",
+            "md5": "e056e23559965f2ebabf47aad0fe51a3"
+          },
+          "required_dependencies": [],
+          "size": 737407,
+          "date_published": "2019-06-06T01:32:08.750Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "CgeGcK5NBbZR1xse",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "clumps"
+      },
+      "name": {
+        "curseforge": "Clumps"
+      },
+      "id": {
+        "curseforge": "256717"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Clumps-3.1.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2666/198/Clumps-3.1.2.jar",
+          "id": "2666198",
+          "parent_id": "256717",
+          "hashes": {
+            "sha1": "6ea78bea8006e3924bc37c2aef0115134c8af07b",
+            "md5": "e0c4c4f04aeb0e0a48fc7534f9e7d6be"
+          },
+          "required_dependencies": [],
+          "size": 13792,
+          "date_published": "2019-01-28T22:56:57.450Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "Qnkz7AN2IOrJNaWL",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "cofh-core"
+      },
+      "name": {
+        "curseforge": "CoFH Core"
+      },
+      "id": {
+        "curseforge": "69162"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "CoFHCore-1.12.2-4.6.6.1-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2920/433/CoFHCore-1.12.2-4.6.6.1-universal.jar",
+          "id": "2920433",
+          "parent_id": "69162",
+          "hashes": {
+            "sha1": "4dd5aa3ff30d7966ae253556f79bb3f13bc5576e",
+            "md5": "f147d3b87f97bb317e1c37cba0dde002"
+          },
+          "required_dependencies": [],
+          "size": 848187,
+          "date_published": "2020-04-03T23:51:47.750Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "32elyzlg2zaRZX09",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "cofh-world"
+      },
+      "name": {
+        "curseforge": "CoFH World"
+      },
+      "id": {
+        "curseforge": "271384"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "CoFHWorld-1.12.2-1.4.0.1-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2920/434/CoFHWorld-1.12.2-1.4.0.1-universal.jar",
+          "id": "2920434",
+          "parent_id": "271384",
+          "hashes": {
+            "sha1": "863e1524fe0087d434a5e44d27cc2dd0353b9399",
+            "md5": "f2bfd74e76b71bdee8a20a9243dd5cdf"
+          },
+          "required_dependencies": [],
+          "size": 505987,
+          "date_published": "2020-04-03T23:52:03.300Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "lGTYG9uPoZ8chud7",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "codechicken-lib-1-8"
+      },
+      "name": {
+        "curseforge": "CodeChicken Lib 1.8.+"
+      },
+      "id": {
+        "curseforge": "242818"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "CodeChickenLib-1.12.2-3.2.3.358-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2779/848/CodeChickenLib-1.12.2-3.2.3.358-universal.jar",
+          "id": "2779848",
+          "parent_id": "242818",
+          "hashes": {
+            "sha1": "b6a7e3b889c354216059a3bfad298e30a1e46a2d",
+            "md5": "3b5e44db5ac96fb23a439590b6731a31"
+          },
+          "required_dependencies": [],
+          "size": 704330,
+          "date_published": "2019-09-06T23:00:03.483Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "xqJFcsnRH7ell2hv",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "comforts"
+      },
+      "name": {
+        "curseforge": "Comforts"
+      },
+      "id": {
+        "curseforge": "276951"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "comforts-1.12.2-1.4.1.3.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2880/613/comforts-1.12.2-1.4.1.3.jar",
+          "id": "2880613",
+          "parent_id": "276951",
+          "hashes": {
+            "sha1": "30528a47630935ba8517dcd5a28263a8be117b5f",
+            "md5": "47b49d007c3e337c294822cb34e59c4c"
+          },
+          "required_dependencies": [],
+          "size": 167301,
+          "date_published": "2020-02-13T00:22:47.387Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "gHUeovdeuzqRxk2Y",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "commons0815"
+      },
+      "name": {
+        "curseforge": "Commons0815"
+      },
+      "id": {
+        "curseforge": "346326"
+      },
+      "redistributable": false,
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Commons0815-1.12.2-1.4.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3248/796/Commons0815-1.12.2-1.4.0.jar",
+          "id": "3248796",
+          "parent_id": "346326",
+          "hashes": {
+            "sha1": "076ed53a86f503add06c252856a1a8ad7b0d2667",
+            "md5": "c906c66a6282d142b4186c9dcd0a6cc2"
+          },
+          "required_dependencies": [],
+          "size": 316392,
+          "date_published": "2021-03-23T13:20:15.500Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "AGKluGnaanCJrhps",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "compact-machines"
+      },
+      "name": {
+        "curseforge": "Compact Machines"
+      },
+      "id": {
+        "curseforge": "224218"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "compactmachines3-1.12.2-3.0.18-b278.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2707/509/compactmachines3-1.12.2-3.0.18-b278.jar",
+          "id": "2707509",
+          "parent_id": "224218",
+          "hashes": {
+            "sha1": "aca4d439b8a7c480217c43ebda60772ef6eb392e",
+            "md5": "e195df8997b3e7fe70b3b39266aceb79"
+          },
+          "required_dependencies": [],
+          "size": 730062,
+          "date_published": "2019-05-05T13:17:27.990Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "yox46ZEI98Q7EsWU",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "ctm"
+      },
+      "name": {
+        "curseforge": "ConnectedTexturesMod"
+      },
+      "id": {
+        "curseforge": "267602"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "CTM-MC1.12.2-1.0.2.31.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2915/363/CTM-MC1.12.2-1.0.2.31.jar",
+          "id": "2915363",
+          "parent_id": "267602",
+          "hashes": {
+            "sha1": "892e0788531269bfa2f356e4e12825e19d4e5412",
+            "md5": "77a8bb5486c97e3eaa6f45e5bd768864"
+          },
+          "required_dependencies": [],
+          "size": 199045,
+          "date_published": "2020-03-29T00:19:35.120Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "QMtRSK8vx5ECOVzn",
+      "pakku_links": [
+        "QlFyxAPjd3RvtRI9",
+        "aw3oAgX9Xi0DVEoK"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "constructs-armory"
+      },
+      "name": {
+        "curseforge": "Construct's Armory"
+      },
+      "id": {
+        "curseforge": "287683"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "conarm-1.12.2-1.2.5.10.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3174/535/conarm-1.12.2-1.2.5.10.jar",
+          "id": "3174535",
+          "parent_id": "287683",
+          "hashes": {
+            "sha1": "373e8f6f56605d7eacb5d7d2f4e1ffea5e6d844b",
+            "md5": "b5bf1c931ac479b7678bea8b8624ac9f"
+          },
+          "required_dependencies": [
+            "74072",
+            "74924"
+          ],
+          "size": 894824,
+          "date_published": "2021-01-20T02:39:44.960Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "wxcrROIFSU9rGhXC",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "controlling"
+      },
+      "name": {
+        "curseforge": "Controlling"
+      },
+      "id": {
+        "curseforge": "250398"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Controlling-3.0.10.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3025/548/Controlling-3.0.10.jar",
+          "id": "3025548",
+          "parent_id": "250398",
+          "hashes": {
+            "sha1": "151671af56599d39ef5ca41bf9bda3584b6818e1",
+            "md5": "7696135b09e93265ff190e1ee97a8257"
+          },
+          "required_dependencies": [],
+          "size": 29043,
+          "date_published": "2020-08-06T22:39:44.517Z"
+        }
+      ],
+      "side": "CLIENT"
+    },
+    {
+      "pakku_id": "5nfTrTrVLjSg1XVg",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "corail-tombstone"
+      },
+      "name": {
+        "curseforge": "Corail Tombstone"
+      },
+      "id": {
+        "curseforge": "243707"
+      },
+      "redistributable": false,
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "tombstone-4.4.0-1.12.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3303/465/tombstone-4.4.0-1.12.2.jar",
+          "id": "3303465",
+          "parent_id": "243707",
+          "hashes": {
+            "sha1": "b47cc119e76b6e3a3334986e1bec79634f93ed54",
+            "md5": "fd665dad41d21b83f69ade5c2ec658e6"
+          },
+          "required_dependencies": [],
+          "size": 1051436,
+          "date_published": "2021-05-09T08:05:02.090Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "k5ilTzYUkgmwsoQ8",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "cosmetic-armor-reworked"
+      },
+      "name": {
+        "curseforge": "Cosmetic Armor Reworked"
+      },
+      "id": {
+        "curseforge": "237307"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "CosmeticArmorReworked-1.12.2-v5a.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2937/869/CosmeticArmorReworked-1.12.2-v5a.jar",
+          "id": "2937869",
+          "parent_id": "237307",
+          "hashes": {
+            "sha1": "dae97e0a1539702b07ffa5e48410e57c470e3bd0",
+            "md5": "18d7753f69e6f8fed9350b4d908008a9"
+          },
+          "required_dependencies": [],
+          "size": 72111,
+          "date_published": "2020-04-22T22:07:29.417Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "jTUj7xfPo3MFZGLg",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "crafttweaker"
+      },
+      "name": {
+        "curseforge": "CraftTweaker"
+      },
+      "id": {
+        "curseforge": "239197"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "CraftTweaker2-1.12-4.1.20.646.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3294/372/CraftTweaker2-1.12-4.1.20.646.jar",
+          "id": "3294372",
+          "parent_id": "239197",
+          "hashes": {
+            "sha1": "313584578216ffed8d53f88e70631c70635d2b99",
+            "md5": "5c038b5936ffe6084fcc866bec25fa01"
+          },
+          "required_dependencies": [],
+          "size": 1540699,
+          "date_published": "2021-04-30T23:02:58.480Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "J0DBLGr5oaAYqKQA",
+      "pakku_links": [
+        "lNpcpebIiXHvlgea",
+        "lGTYG9uPoZ8chud7"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "draconic-evolution"
+      },
+      "name": {
+        "curseforge": "Draconic Evolution"
+      },
+      "id": {
+        "curseforge": "223565"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Draconic-Evolution-1.12.2-2.3.27.353-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3051/542/Draconic-Evolution-1.12.2-2.3.27.353-universal.jar",
+          "id": "3051542",
+          "parent_id": "223565",
+          "hashes": {
+            "sha1": "578f6ef815162666d122a67f447072c8959dbb4d",
+            "md5": "812fd3a510f59293169849fa69565e6b"
+          },
+          "required_dependencies": [
+            "231382",
+            "242818",
+            "270789"
+          ],
+          "size": 5708541,
+          "date_published": "2020-09-07T12:42:06.067Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "85e2d6Djw8swNLuA",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "ender-io"
+      },
+      "name": {
+        "curseforge": "Ender IO"
+      },
+      "id": {
+        "curseforge": "64578"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "EnderIO-1.12.2-5.2.66.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3124/452/EnderIO-1.12.2-5.2.66.jar",
+          "id": "3124452",
+          "parent_id": "64578",
+          "hashes": {
+            "sha1": "910b1efc1e6e781e97daed4890fe52456d764858",
+            "md5": "bb115594256d21b416e33a89eeb38306"
+          },
+          "required_dependencies": [
+            "231868"
+          ],
+          "size": 8846109,
+          "date_published": "2020-11-27T11:43:19.517Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "nnYAOCZw3gYgAf2w",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "ender-io-endergy"
+      },
+      "name": {
+        "curseforge": "Ender IO Endergy"
+      },
+      "id": {
+        "curseforge": "304346"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "EnderIO-endergy-1.12.2-5.2.66.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3124/450/EnderIO-endergy-1.12.2-5.2.66.jar",
+          "id": "3124450",
+          "parent_id": "304346",
+          "hashes": {
+            "sha1": "64cef5f30c7d1fae33a476a26996fdd2897831c0",
+            "md5": "c0ee462be7f19962311258acd1066717"
+          },
+          "required_dependencies": [],
+          "size": 118516,
+          "date_published": "2020-11-27T11:43:13.590Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "VDZsEoOQDTYypLaH",
+      "pakku_links": [
+        "lGTYG9uPoZ8chud7"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "ender-storage-1-8"
+      },
+      "name": {
+        "curseforge": "Ender Storage 1.8.+"
+      },
+      "id": {
+        "curseforge": "245174"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "EnderStorage-1.12.2-2.4.6.137-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2755/787/EnderStorage-1.12.2-2.4.6.137-universal.jar",
+          "id": "2755787",
+          "parent_id": "245174",
+          "hashes": {
+            "sha1": "7a872baf72b1da038704056a0cf7bbcc40bfa4d6",
+            "md5": "c66000e24e8c11675db554c644b31bda"
+          },
+          "required_dependencies": [
+            "242818"
+          ],
+          "size": 223250,
+          "date_published": "2019-08-06T08:46:44.310Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "jxDecjvmVTdihVBm",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "endercore"
+      },
+      "name": {
+        "curseforge": "EnderCore"
+      },
+      "id": {
+        "curseforge": "231868"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "EnderCore-1.12.2-0.5.76.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2972/849/EnderCore-1.12.2-0.5.76.jar",
+          "id": "2972849",
+          "parent_id": "231868",
+          "hashes": {
+            "sha1": "a61fda64cfb0e3852690678fbd7375a1ea982884",
+            "md5": "6164be012de6ee761e37f54a74074125"
+          },
+          "required_dependencies": [],
+          "size": 647959,
+          "date_published": "2020-06-05T07:33:28.397Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "ThbxGFrAliwSSxdU",
+      "pakku_links": [
+        "yymBzG84bx0upuyx"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "environmental-tech"
+      },
+      "name": {
+        "curseforge": "Environmental Tech"
+      },
+      "id": {
+        "curseforge": "245453"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "environmentaltech-1.12.2-2.0.20.1.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2691/536/environmentaltech-1.12.2-2.0.20.1.jar",
+          "id": "2691536",
+          "parent_id": "245453",
+          "hashes": {
+            "sha1": "2505c74c38e7083448a9473a7fba4713d9d620c1",
+            "md5": "ecd45a01612427f81b0520767b475dd9"
+          },
+          "required_dependencies": [
+            "245480"
+          ],
+          "size": 1001848,
+          "date_published": "2019-03-25T06:54:18.240Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "0uBgIKbnVM8eollZ",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "extra-utilities"
+      },
+      "name": {
+        "curseforge": "Extra Utilities"
+      },
+      "id": {
+        "curseforge": "225561"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "extrautils2-1.12-1.9.9.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2678/374/extrautils2-1.12-1.9.9.jar",
+          "id": "2678374",
+          "parent_id": "225561",
+          "hashes": {
+            "sha1": "9f9a217b23626cb338cf229054ed490d913610dc",
+            "md5": "1ea591619e6d5204bf077214868772ef"
+          },
+          "required_dependencies": [],
+          "size": 3226408,
+          "date_published": "2019-02-21T22:11:37.027Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "Z5YTF4Rxya5HseXA",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "extreme-reactors"
+      },
+      "name": {
+        "curseforge": "Extreme Reactors"
+      },
+      "id": {
+        "curseforge": "250277"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ExtremeReactors-1.12.2-0.4.5.68.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3194/746/ExtremeReactors-1.12.2-0.4.5.68.jar",
+          "id": "3194746",
+          "parent_id": "250277",
+          "hashes": {
+            "sha1": "69dde2f0c2b2c204a66f5ae5c704a39f6b08c6ef",
+            "md5": "ea53f47ee48439a3fea2586e023bd6c8"
+          },
+          "required_dependencies": [
+            "247921"
+          ],
+          "size": 1149733,
+          "date_published": "2021-02-06T15:39:56.240Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "EABbg7REpFIYu6sf",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "ftb-library-legacy-forge"
+      },
+      "name": {
+        "curseforge": "FTB Library (Forge) (Legacy)"
+      },
+      "id": {
+        "curseforge": "237167"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "FTBLib-5.4.7.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2985/811/FTBLib-5.4.7.2.jar",
+          "id": "2985811",
+          "parent_id": "237167",
+          "hashes": {
+            "sha1": "7c20cd223bc2334edf153e074f35acdbcab3c976",
+            "md5": "ea749a3a3391d490ffcdf025e5de48d9"
+          },
+          "required_dependencies": [],
+          "size": 934370,
+          "date_published": "2020-06-22T13:44:34.150Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "QNRk5ZbdP2jGq2Tf",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "fairy-lights"
+      },
+      "name": {
+        "curseforge": "Fairy Lights"
+      },
+      "id": {
+        "curseforge": "233342"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "fairylights-2.2.0-1.12.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3068/499/fairylights-2.2.0-1.12.2.jar",
+          "id": "3068499",
+          "parent_id": "233342",
+          "hashes": {
+            "sha1": "580435ee63ddb132b7cd6c8b3e3fb216199510ca",
+            "md5": "e6bc3eec7d73c3b5f2f1d88aa8b0f933"
+          },
+          "required_dependencies": [],
+          "size": 1161511,
+          "date_published": "2020-09-29T17:50:52.067Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "0iwoSKAtQrVUgedI",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "fastfurnace"
+      },
+      "name": {
+        "curseforge": "FastFurnace"
+      },
+      "id": {
+        "curseforge": "299540"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "FastFurnace-1.12.2-1.3.1.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2706/111/FastFurnace-1.12.2-1.3.1.jar",
+          "id": "2706111",
+          "parent_id": "299540",
+          "hashes": {
+            "sha1": "3091f2d5cb91c384b39729102e30abbda909b880",
+            "md5": "b84cc8a587dbd35fef2dbc3e0b9435aa"
+          },
+          "required_dependencies": [],
+          "size": 10035,
+          "date_published": "2019-05-01T21:29:47.233Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "salBbFFT3KRMcjK8",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "fastworkbench"
+      },
+      "name": {
+        "curseforge": "FastWorkbench"
+      },
+      "id": {
+        "curseforge": "288885"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "FastWorkbench-1.12.2-1.7.3.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2838/777/FastWorkbench-1.12.2-1.7.3.jar",
+          "id": "2838777",
+          "parent_id": "288885",
+          "hashes": {
+            "sha1": "e40e850c8fb065e805538c8bf275d64b6cd5d6a7",
+            "md5": "b55a31e4193204572acf05f78e0deedc"
+          },
+          "required_dependencies": [
+            "283644"
+          ],
+          "size": 26515,
+          "date_published": "2019-12-09T00:14:14.563Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "2YD7jyttW1solh2E",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "flans-mod-5-5-2"
+      },
+      "name": {
+        "curseforge": "Flan's Mod: Legacy"
+      },
+      "id": {
+        "curseforge": "317310"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Flan's Mod-1.12.2-5.10.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3278/90/Flan's Mod-1.12.2-5.10.0.jar",
+          "id": "3278090",
+          "parent_id": "317310",
+          "hashes": {
+            "sha1": "817fd9cde420c7c65414b66fc5167c6b6e9dd068",
+            "md5": "0cc53ac00145d96448d5d20eae4e2ed6"
+          },
+          "required_dependencies": [],
+          "size": 2259973,
+          "date_published": "2021-04-15T18:02:07.900Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "btadZrSidYqR6crM",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "flans-world-war-two-pack"
+      },
+      "name": {
+        "curseforge": "Flan’s World War Two Pack"
+      },
+      "id": {
+        "curseforge": "571485"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "WW2_Content_Pack_1.12.2_5.5.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3620/475/WW2_Content_Pack_1.12.2_5.5.2.jar",
+          "id": "3620475",
+          "parent_id": "571485",
+          "hashes": {
+            "sha1": "4d1c2dcf6bacc4fc1e856b334f9fde04f116395b",
+            "md5": "510fc04169f8b50d3d3ff330e0bdf31e"
+          },
+          "required_dependencies": [],
+          "size": 5857111,
+          "date_published": "2022-01-23T14:04:33.237Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "HrWrXefyGgvKZYBw",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "flux-networks"
+      },
+      "name": {
+        "curseforge": "Flux Networks"
+      },
+      "id": {
+        "curseforge": "248020"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "FluxNetworks-1.12.2-4.1.1.34.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3178/199/FluxNetworks-1.12.2-4.1.1.34.jar",
+          "id": "3178199",
+          "parent_id": "248020",
+          "hashes": {
+            "sha1": "561e36a86cfa0c19cdaddc897f47acebf1909ef3",
+            "md5": "dc5f666ad856dd1da2b195f03a815bb3"
+          },
+          "required_dependencies": [],
+          "size": 475994,
+          "date_published": "2021-01-23T04:51:28.680Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "0TppcKvUGH0vJhvp",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "foamfix-optimization-mod"
+      },
+      "name": {
+        "curseforge": "Foam​Fix"
+      },
+      "id": {
+        "curseforge": "278494"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "foamfix-0.10.11-1.12.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3137/883/foamfix-0.10.11-1.12.2.jar",
+          "id": "3137883",
+          "parent_id": "278494",
+          "hashes": {
+            "sha1": "6df0efeff2486f284ea76fe1b6e2c0831cde004a",
+            "md5": "005b3d124df67e4c2ca7c1aeb1b2cb7c"
+          },
+          "required_dependencies": [],
+          "size": 210423,
+          "date_published": "2020-12-13T21:59:32.830Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "uzJMnDpEyZLN8Xqn",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "forestry"
+      },
+      "name": {
+        "curseforge": "Forestry"
+      },
+      "id": {
+        "curseforge": "59751"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "forestry_1.12.2-5.8.2.387.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2684/780/forestry_1.12.2-5.8.2.387.jar",
+          "id": "2684780",
+          "parent_id": "59751",
+          "hashes": {
+            "sha1": "3e1ee23afc96693743652b11e04fee401a1d6f19",
+            "md5": "367a01e7ff21262fa3dfc71e8fbd7332"
+          },
+          "required_dependencies": [],
+          "size": 5232265,
+          "date_published": "2019-03-08T17:52:33.560Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "C2PPEqLmaQ8VuvBz",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "forgeendertech"
+      },
+      "name": {
+        "curseforge": "ForgeEndertech"
+      },
+      "id": {
+        "curseforge": "244844"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ForgeEndertech-1.12.2-4.5.5.0-build.0561.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3137/504/ForgeEndertech-1.12.2-4.5.5.0-build.0561.jar",
+          "id": "3137504",
+          "parent_id": "244844",
+          "hashes": {
+            "sha1": "d4af77d2938ff8313da4d8d78857d4d5b46c79e6",
+            "md5": "741c6695d14ad6614d9ebfe80fcb5565"
+          },
+          "required_dependencies": [],
+          "size": 943433,
+          "date_published": "2020-12-13T14:54:12.023Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "87yTjw4k0xHAEsvl",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "fullscreen-windowed-borderless-for-minecraft"
+      },
+      "name": {
+        "curseforge": "Fullscreen Windowed (Borderless) for Minecraft"
+      },
+      "id": {
+        "curseforge": "227441"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "FullscreenWindowed-1.12-1.6.0.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2456/7/FullscreenWindowed-1.12-1.6.0.jar",
+          "id": "2456007",
+          "parent_id": "227441",
+          "hashes": {
+            "sha1": "adf9adbaa083d3b19ce31650457b43e1b9192402",
+            "md5": "c7679200bdf1f6cb71361555407a4c7f"
+          },
+          "required_dependencies": [],
+          "size": 18396,
+          "date_published": "2017-07-25T22:08:17.763Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "oPu9n0RewMzskVaz",
+      "pakku_links": [
+        "4d18SoomhWzHhn50"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "gendustry"
+      },
+      "name": {
+        "curseforge": "Gendustry"
+      },
+      "id": {
+        "curseforge": "70492"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "gendustry-1.6.5.8-mc1.12.2.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2516/215/gendustry-1.6.5.8-mc1.12.2.jar",
+          "id": "2516215",
+          "parent_id": "70492",
+          "hashes": {
+            "sha1": "fdb69e45f0e54c793b9e52bb49ecedc9dfce13a1",
+            "md5": "81b4720925043e1b4c198cabca9bd87f"
+          },
+          "required_dependencies": [
+            "70496",
+            "59751"
+          ],
+          "size": 1856305,
+          "date_published": "2018-01-02T21:38:46.040Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "Nd6fJWIhTcZBlbRp",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "guide-api"
+      },
+      "name": {
+        "curseforge": "Guide-API"
+      },
+      "id": {
+        "curseforge": "228832"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Guide-API-1.12-2.1.8-63.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2645/992/Guide-API-1.12-2.1.8-63.jar",
+          "id": "2645992",
+          "parent_id": "228832",
+          "hashes": {
+            "sha1": "095b3b85d05118602c7678beb1e56d26930fd0e7",
+            "md5": "117d3d825059fceb0c1d04f8701beb00"
+          },
+          "required_dependencies": [],
+          "size": 169528,
+          "date_published": "2018-12-10T03:50:02.413Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "ux4wCO6rJmqVH7dI",
+      "pakku_links": [
+        "2eeuRrLERHNgJlhl"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "hooked"
+      },
+      "name": {
+        "curseforge": "Hooked"
+      },
+      "id": {
+        "curseforge": "297209"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "hooked-1.0.3.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2607/310/hooked-1.0.3.jar",
+          "id": "2607310",
+          "parent_id": "297209",
+          "hashes": {
+            "sha1": "b6782fc948c75b2e4afca26af3bb408983023f35",
+            "md5": "a8cfcd9953c4934df3a8dbf7efabe982"
+          },
+          "required_dependencies": [
+            "252910",
+            "227083"
+          ],
+          "size": 161626,
+          "date_published": "2018-08-23T02:28:37.243Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "mDa4rKgO9AlZSbyB",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "hwyla"
+      },
+      "name": {
+        "curseforge": "Hwyla"
+      },
+      "id": {
+        "curseforge": "253449"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Hwyla-1.8.26-B41_1.12.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2568/751/Hwyla-1.8.26-B41_1.12.2.jar",
+          "id": "2568751",
+          "parent_id": "253449",
+          "hashes": {
+            "sha1": "7280d5c0dab42436549bcefc63ff64a1049e5501",
+            "md5": "bca1c069d9171d331d211d24e8a3b770"
+          },
+          "required_dependencies": [],
+          "size": 453778,
+          "date_published": "2018-06-02T22:55:49.297Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "1ibBLiQgl5FMHJOm",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "immersive-engineering"
+      },
+      "name": {
+        "curseforge": "Immersive Engineering"
+      },
+      "id": {
+        "curseforge": "231951"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ImmersiveEngineering-0.12-98.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2974/106/ImmersiveEngineering-0.12-98.jar",
+          "id": "2974106",
+          "parent_id": "231951",
+          "hashes": {
+            "sha1": "633070d9c447fdaf6a9ead59425017815c890c63",
+            "md5": "affce9a7f7cb9ab257135da89314e07e"
+          },
+          "required_dependencies": [],
+          "size": 6360959,
+          "date_published": "2020-06-06T20:20:24.903Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "OpwN42SRzOV8iCmY",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "improvedbackpacks"
+      },
+      "name": {
+        "curseforge": "Improved Backpacks"
+      },
+      "id": {
+        "curseforge": "270457"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ImprovedBackpacks-1.12.2-1.5.0.0.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2918/455/ImprovedBackpacks-1.12.2-1.5.0.0.jar",
+          "id": "2918455",
+          "parent_id": "270457",
+          "hashes": {
+            "sha1": "021f50ce1abe2d504f8111df75cf845e03efd3fa",
+            "md5": "d70e51b7f1ef8f883ecc7b25712bc1e0"
+          },
+          "required_dependencies": [],
+          "size": 167649,
+          "date_published": "2020-04-01T16:26:10.100Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "VHBruAPp7wyovvWK",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "industrial-foregoing"
+      },
+      "name": {
+        "curseforge": "Industrial Foregoing"
+      },
+      "id": {
+        "curseforge": "266515"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "industrialforegoing-1.12.2-1.12.13-237.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2745/321/industrialforegoing-1.12.2-1.12.13-237.jar",
+          "id": "2745321",
+          "parent_id": "266515",
+          "hashes": {
+            "sha1": "4f44934b392d7bf1713707a93b29006e98bd7cff",
+            "md5": "a9330399f14295d90e4ec3b5bb93f81f"
+          },
+          "required_dependencies": [
+            "254602"
+          ],
+          "size": 1603134,
+          "date_published": "2019-07-21T09:53:04.747Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "qzEsw6PqSsS1dac8",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "inventory-tweaks"
+      },
+      "name": {
+        "curseforge": "Inventory Tweaks [1.12 only] "
+      },
+      "id": {
+        "curseforge": "223094"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "InventoryTweaks-1.63.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2482/481/InventoryTweaks-1.63.jar",
+          "id": "2482481",
+          "parent_id": "223094",
+          "hashes": {
+            "sha1": "6e00827d1a009da39fa6db5afd2a3d6b024abfe9",
+            "md5": "1e2e33e5710394252abc4b014bc3dcbd"
+          },
+          "required_dependencies": [],
+          "size": 263258,
+          "date_published": "2017-09-21T13:56:21.667Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "A34e9uX9J00dQuqK",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "iron-chests"
+      },
+      "name": {
+        "curseforge": "Iron Chests"
+      },
+      "id": {
+        "curseforge": "228756"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ironchest-1.12.2-7.0.72.847.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2747/935/ironchest-1.12.2-7.0.72.847.jar",
+          "id": "2747935",
+          "parent_id": "228756",
+          "hashes": {
+            "sha1": "adc4c785a484c5d5a4ab9a29e1937faeed4312dd",
+            "md5": "743179bc3a8f50751efbb019acc759a9"
+          },
+          "required_dependencies": [],
+          "size": 956692,
+          "date_published": "2019-07-25T01:20:59.067Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "ZXaMb69jFVPwH4IV",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "jer-ore-integration"
+      },
+      "name": {
+        "curseforge": "JER Ore Integration"
+      },
+      "id": {
+        "curseforge": "296769"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "JEROreIntegration-1.12.2-1.1.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2576/706/JEROreIntegration-1.12.2-1.1.0.jar",
+          "id": "2576706",
+          "parent_id": "296769",
+          "hashes": {
+            "sha1": "295d2e9ab079fe0f9d94ff1e1862a111a7a829f9",
+            "md5": "f22991aefd8e9819bd03086fa23ae229"
+          },
+          "required_dependencies": [
+            "238222",
+            "240630"
+          ],
+          "size": 29839,
+          "date_published": "2018-06-26T14:51:45.060Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "TkDVwzvgqmUrFAk1",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "journeymap"
+      },
+      "name": {
+        "curseforge": "JourneyMap"
+      },
+      "id": {
+        "curseforge": "32274"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "journeymap-1.12.2-5.7.1.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2916/2/journeymap-1.12.2-5.7.1.jar",
+          "id": "2916002",
+          "parent_id": "32274",
+          "hashes": {
+            "sha1": "3da4323f71bcadcf140002a9f49578f0cd5ce8a8",
+            "md5": "8160b970fc14cff30dff2785bb9f964c"
+          },
+          "required_dependencies": [],
+          "size": 6990968,
+          "date_published": "2020-03-29T21:09:22.773Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "TakoGvEgRQwBK2fj",
+      "pakku_links": [
+        "T1hjH4PnwAQLa4yp",
+        "QBLYfL9E80PKmTpM"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "just-enough-harvestcraft"
+      },
+      "name": {
+        "curseforge": "Just Enough HarvestCraft (JEHC)"
+      },
+      "id": {
+        "curseforge": "267939"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "just-enough-harvestcraft-1.12.2-1.7.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2997/129/just-enough-harvestcraft-1.12.2-1.7.2.jar",
+          "id": "2997129",
+          "parent_id": "267939",
+          "hashes": {
+            "sha1": "4ba48aff5c8936e60939c16faebfd5576b4d8770",
+            "md5": "2844aaf4344791b86b7057416ce27c65"
+          },
+          "required_dependencies": [
+            "221857",
+            "238222"
+          ],
+          "size": 45829,
+          "date_published": "2020-07-05T20:20:12.280Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "QBLYfL9E80PKmTpM",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "jei"
+      },
+      "name": {
+        "curseforge": "Just Enough Items (JEI)"
+      },
+      "id": {
+        "curseforge": "238222"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "jei_1.12.2-4.16.1.301.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3040/523/jei_1.12.2-4.16.1.301.jar",
+          "id": "3040523",
+          "parent_id": "238222",
+          "hashes": {
+            "sha1": "3045e8440ea44071d8b83c4e7b3c190348fdc527",
+            "md5": "1dee4be93d666e2228039c551e927b35"
+          },
+          "required_dependencies": [],
+          "size": 653211,
+          "date_published": "2020-08-24T01:01:39.123Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "k2V4i26QUSPnpRDI",
+      "pakku_links": [
+        "QBLYfL9E80PKmTpM"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "just-enough-resources-jer"
+      },
+      "name": {
+        "curseforge": "Just Enough Resources (JER)"
+      },
+      "id": {
+        "curseforge": "240630"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "JustEnoughResources-1.12.2-0.9.2.60.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2728/585/JustEnoughResources-1.12.2-0.9.2.60.jar",
+          "id": "2728585",
+          "parent_id": "240630",
+          "hashes": {
+            "sha1": "3d4c9b8bb4ad948c7e26b7becd1c836f8cb34d07",
+            "md5": "87a4666549a60d8fb423883dd4ee6232"
+          },
+          "required_dependencies": [
+            "238222"
+          ],
+          "size": 222270,
+          "date_published": "2019-06-23T11:17:34.077Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "q61G31oD4UMYIOKy",
+      "pakku_links": [
+        "Yhyj62jWXGbt1kQ2"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "laggoggles"
+      },
+      "name": {
+        "curseforge": "LagGoggles"
+      },
+      "id": {
+        "curseforge": "283525"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "LagGoggles-1.12.2-5.8-132.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2947/622/LagGoggles-1.12.2-5.8-132.jar",
+          "id": "2947622",
+          "parent_id": "283525",
+          "hashes": {
+            "sha1": "37ed9cf32bb3d0b3ae8e746cc10bb137cfe9fd3c",
+            "md5": "02d6e4135058e41d65af8a3b4710a581"
+          },
+          "required_dependencies": [
+            "377201"
+          ],
+          "size": 182688,
+          "date_published": "2020-05-03T20:59:21.783Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "VqreyPzir4qfEsZP",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "libnine"
+      },
+      "name": {
+        "curseforge": "LibNine"
+      },
+      "id": {
+        "curseforge": "322344"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "libnine-1.12.2-1.2.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3073/839/libnine-1.12.2-1.2.0.jar",
+          "id": "3073839",
+          "parent_id": "322344",
+          "hashes": {
+            "sha1": "e2e3627d400b45a81156473572423c7c1cea0e3c",
+            "md5": "b53aef16a3e03dd34024421b8400e267"
+          },
+          "required_dependencies": [],
+          "size": 387410,
+          "date_published": "2020-10-07T04:36:22.980Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "3JYpEXKkvkIOekel",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "librarianlib"
+      },
+      "name": {
+        "curseforge": "LibrarianLib"
+      },
+      "id": {
+        "curseforge": "252910"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "librarianlib-1.12.2-4.22.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3041/340/librarianlib-1.12.2-4.22.jar",
+          "id": "3041340",
+          "parent_id": "252910",
+          "hashes": {
+            "sha1": "f2e75d6899a26fe32b0b0ee2ad33c68a70bd91e6",
+            "md5": "f614d7b176957417a936e9f41d2e7fe0"
+          },
+          "required_dependencies": [
+            "248453"
+          ],
+          "size": 40713059,
+          "date_published": "2020-08-25T00:21:17.630Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "Jhjmo56lq5RdjCEt",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "light-level-overlay-reloaded"
+      },
+      "name": {
+        "curseforge": "Light Level Overlay Reloaded"
+      },
+      "id": {
+        "curseforge": "226670"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "LLOverlayReloaded-1.1.6-mc1.12.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2563/430/LLOverlayReloaded-1.1.6-mc1.12.2.jar",
+          "id": "2563430",
+          "parent_id": "226670",
+          "hashes": {
+            "sha1": "38de949c94ac06b2fce94e642b729568ce7788af",
+            "md5": "23f498874f1596b7a8c167ec4327b360"
+          },
+          "required_dependencies": [],
+          "size": 17931,
+          "date_published": "2018-05-20T01:49:28.533Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "QlFyxAPjd3RvtRI9",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "mantle"
+      },
+      "name": {
+        "curseforge": "Mantle"
+      },
+      "id": {
+        "curseforge": "74924"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Mantle-1.12-1.3.3.55.jar",
+          "mc_versions": [
+            "1.12",
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2713/386/Mantle-1.12-1.3.3.55.jar",
+          "id": "2713386",
+          "parent_id": "74924",
+          "hashes": {
+            "sha1": "a1e5d5c197dae3e92637cafb8cd996185191165b",
+            "md5": "1026f5f8d3c4997831decd9023ca65a6"
+          },
+          "required_dependencies": [],
+          "size": 843486,
+          "date_published": "2019-05-19T20:21:43.573Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "MnMlwS8t9y8RvSKq",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "mcjtylib"
+      },
+      "name": {
+        "curseforge": "McJtyLib"
+      },
+      "id": {
+        "curseforge": "233105"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "mcjtylib-1.12-3.5.4.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2745/846/mcjtylib-1.12-3.5.4.jar",
+          "id": "2745846",
+          "parent_id": "233105",
+          "hashes": {
+            "sha1": "8f3e381c4aea651f55ed1cd35fd69613fcd7f9da",
+            "md5": "45ac9983da9fd2bc7fe3446b9f4287c1"
+          },
+          "required_dependencies": [],
+          "size": 544856,
+          "date_published": "2019-07-22T03:27:04.243Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "wyU7zNnflp233SN2",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "mekanism"
+      },
+      "name": {
+        "curseforge": "Mekanism"
+      },
+      "id": {
+        "curseforge": "268560"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Mekanism-1.12.2-9.8.3.390.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2835/175/Mekanism-1.12.2-9.8.3.390.jar",
+          "id": "2835175",
+          "parent_id": "268560",
+          "hashes": {
+            "sha1": "1d5b531b7c107d6946b3e957f4554e2cb7686320",
+            "md5": "e622b8365b9a1190b3b6cc042854e870"
+          },
+          "required_dependencies": [],
+          "size": 7863657,
+          "date_published": "2019-12-01T07:56:18.493Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "XuvSaS0jRS9O19vD",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "mob-grinding-utils"
+      },
+      "name": {
+        "curseforge": "Mob Grinding Utils"
+      },
+      "id": {
+        "curseforge": "254241"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "MobGrindingUtils-0.3.13.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2656/683/MobGrindingUtils-0.3.13.jar",
+          "id": "2656683",
+          "parent_id": "254241",
+          "hashes": {
+            "sha1": "3877e973f9363878956ac43f51875d9e82b1f499",
+            "md5": "a93bd7ac7c3fe91626308c9636ba0e46"
+          },
+          "required_dependencies": [],
+          "size": 951922,
+          "date_published": "2019-01-05T20:29:13.953Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "T2QYM8HRbQ5H0dvg",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "mouse-tweaks"
+      },
+      "name": {
+        "curseforge": "Mouse Tweaks"
+      },
+      "id": {
+        "curseforge": "60089"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "MouseTweaks-2.10-mc1.12.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2671/937/MouseTweaks-2.10-mc1.12.2.jar",
+          "id": "2671937",
+          "parent_id": "60089",
+          "hashes": {
+            "sha1": "0d3b0589021905b2eab8ba93805e9fdef463288e",
+            "md5": "e4dcbf47c3f99a780681e3a3a9fcf9e9"
+          },
+          "required_dependencies": [],
+          "size": 75170,
+          "date_published": "2019-02-11T11:33:40.123Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "XAoKOZzhzugXARN8",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "notenoughids"
+      },
+      "name": {
+        "curseforge": "NotEnoughIDs"
+      },
+      "id": {
+        "curseforge": "235107"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "NotEnoughIDs-1.5.4.4.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2695/44/NotEnoughIDs-1.5.4.4.jar",
+          "id": "2695044",
+          "parent_id": "235107",
+          "hashes": {
+            "sha1": "30c75dbc917207050762c8ff77e70f57944f5a48",
+            "md5": "759494e409ce5d2ac277fc350e89500a"
+          },
+          "required_dependencies": [],
+          "size": 31782,
+          "date_published": "2019-04-03T09:37:12.163Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "JYFrIVWKmnbcBJvS",
+      "pakku_links": [
+        "9rfp7wla8tWUbnk0"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "oc-sensors"
+      },
+      "name": {
+        "curseforge": "OC Sensors"
+      },
+      "id": {
+        "curseforge": "269054"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ocsensors-1.0.4-b23.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2525/195/ocsensors-1.0.4-b23.jar",
+          "id": "2525195",
+          "parent_id": "269054",
+          "hashes": {
+            "sha1": "1fdd0eaa621762e5d237cece7487b1f185d572d9",
+            "md5": "b4907f7bab0af39dd235a58082fdcdf7"
+          },
+          "required_dependencies": [
+            "223008"
+          ],
+          "size": 81332,
+          "date_published": "2018-01-28T08:41:38.487Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "zV0n6O4frzs7dOF8",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "openblocks"
+      },
+      "name": {
+        "curseforge": "OpenBlocks"
+      },
+      "id": {
+        "curseforge": "228816"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "OpenBlocks-1.12.2-1.8.1.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2699/56/OpenBlocks-1.12.2-1.8.1.jar",
+          "id": "2699056",
+          "parent_id": "228816",
+          "hashes": {
+            "sha1": "6c231ff28e0c80025b0ec11f86ce9de1e9d109db",
+            "md5": "cd7f642f983669c6ae94d6a999d0d6e9"
+          },
+          "required_dependencies": [
+            "228815"
+          ],
+          "size": 3217616,
+          "date_published": "2019-04-14T10:37:38.517Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "9rfp7wla8tWUbnk0",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "opencomputers"
+      },
+      "name": {
+        "curseforge": "OpenComputers"
+      },
+      "id": {
+        "curseforge": "223008"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "OpenComputers-MC1.12.2-1.7.5.192.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2828/357/OpenComputers-MC1.12.2-1.7.5.192.jar",
+          "id": "2828357",
+          "parent_id": "223008",
+          "hashes": {
+            "sha1": "8eff5dc6b00a50b13ad6f3e6a838049bbf8306f8",
+            "md5": "1da9dd8478ba6d682f2787746776e18a"
+          },
+          "required_dependencies": [],
+          "size": 15643758,
+          "date_published": "2019-11-17T00:02:08.283Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "gclqEv0Nlw35ZywD",
+      "pakku_links": [
+        "9rfp7wla8tWUbnk0",
+        "gHUeovdeuzqRxk2Y"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "openglasses2"
+      },
+      "name": {
+        "curseforge": "OpenGlasses2"
+      },
+      "id": {
+        "curseforge": "300957"
+      },
+      "redistributable": false,
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "OpenGlasses-MC1.12.2-2.2-50.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2842/055/OpenGlasses-MC1.12.2-2.2-50.jar",
+          "id": "2842055",
+          "parent_id": "300957",
+          "hashes": {
+            "sha1": "5ba88b516bd19af6b29edddf068299c087987fc3",
+            "md5": "d88304f35084139d7ee9707303d65847"
+          },
+          "required_dependencies": [
+            "223008",
+            "346326"
+          ],
+          "size": 435124,
+          "date_published": "2019-12-13T12:23:17.273Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "3a2TXmKBgEUlG2yK",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "openmodslib"
+      },
+      "name": {
+        "curseforge": "OpenModsLib"
+      },
+      "id": {
+        "curseforge": "228815"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "OpenModsLib-1.12.2-0.12.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2699/55/OpenModsLib-1.12.2-0.12.2.jar",
+          "id": "2699055",
+          "parent_id": "228815",
+          "hashes": {
+            "sha1": "210cc6b18b63ae0d3110b8e8ed843bc847627eb0",
+            "md5": "9c0606c553fbdf86e2f459c1cc40414d"
+          },
+          "required_dependencies": [],
+          "size": 2639587,
+          "date_published": "2019-04-14T10:36:25.690Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "v2RpdeSGnnBGDuFK",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "ore-excavation"
+      },
+      "name": {
+        "curseforge": "Ore Excavation"
+      },
+      "id": {
+        "curseforge": "250898"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "OreExcavation-1.4.150.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2897/369/OreExcavation-1.4.150.jar",
+          "id": "2897369",
+          "parent_id": "250898",
+          "hashes": {
+            "sha1": "d5e32554a78d95e40ecb85c32138531cb433f19f",
+            "md5": "868369238ff464e7bd081d6d5fc17224"
+          },
+          "required_dependencies": [],
+          "size": 184743,
+          "date_published": "2020-03-09T07:28:53.517Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "XhOohlCvuuOChPsp",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "overloaded-armor-bar"
+      },
+      "name": {
+        "curseforge": "Overloaded Armor Bar"
+      },
+      "id": {
+        "curseforge": "314002"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "overloadedarmorbar-1.0.4g.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2719/400/overloadedarmorbar-1.0.4g.jar",
+          "id": "2719400",
+          "parent_id": "314002",
+          "hashes": {
+            "sha1": "f9d557a6bb00e765984f39eec87eed9b5e873c7b",
+            "md5": "acad421c31ba44659f4809d767e63821"
+          },
+          "required_dependencies": [],
+          "size": 18649,
+          "date_published": "2019-06-03T02:27:01.907Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "DKe6Ixf1SVYyxe4v",
+      "pakku_links": [
+        "90ujB5hlU08zebds",
+        "ACQ9CnIdXKkUPQVT",
+        "VqreyPzir4qfEsZP",
+        "Wd5sXTAFNT1cUaBk"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "psicaster"
+      },
+      "name": {
+        "curseforge": "PSICaster"
+      },
+      "id": {
+        "curseforge": "435119"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "psicaster-1.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3204/251/psicaster-1.2.jar",
+          "id": "3204251",
+          "parent_id": "435119",
+          "hashes": {
+            "sha1": "1bcd5486a59f3d0deb128e3a1fd657d62aa57832",
+            "md5": "7b2f2ba6a0792b9716d5a4469687cc2a"
+          },
+          "required_dependencies": [
+            "241665",
+            "339394",
+            "250363",
+            "322344"
+          ],
+          "size": 43069,
+          "date_published": "2021-02-14T23:16:36.890Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "T1hjH4PnwAQLa4yp",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "pams-harvestcraft"
+      },
+      "name": {
+        "curseforge": "Pam's HarvestCraft"
+      },
+      "id": {
+        "curseforge": "221857"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Pam's HarvestCraft 1.12.2zg.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2904/825/Pam's HarvestCraft 1.12.2zg.jar",
+          "id": "2904825",
+          "parent_id": "221857",
+          "hashes": {
+            "sha1": "a064b434253305424755943dd66f389855ade953",
+            "md5": "e8e1ac67accdeea50116e1e92e592397"
+          },
+          "required_dependencies": [],
+          "size": 4912890,
+          "date_published": "2020-03-18T20:32:21.123Z"
+        }
+      ],
+      "side": "CLIENT"
+    },
+    {
+      "pakku_id": "vTEHSCeVKwthl1R4",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "peripheralsplusone-reupload"
+      },
+      "name": {
+        "curseforge": "PeripheralsPlusOne REUPLOAD"
+      },
+      "id": {
+        "curseforge": "985694"
+      },
+      "redistributable": false,
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "PeripheralsPlusOne-1.12.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/5173/460/PeripheralsPlusOne-1.12.2.jar",
+          "id": "5173460",
+          "parent_id": "985694",
+          "hashes": {
+            "sha1": "3b4f562d36fa6a7bb19f330339642112fc0aea18",
+            "md5": "d81a1fc1e6a0001a1ab85a661e4c7b3a"
+          },
+          "required_dependencies": [],
+          "size": 14326431,
+          "date_published": "2024-03-11T03:51:25.113Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "3jN9aza2K2RHJ6cx",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "phosphor-forge"
+      },
+      "name": {
+        "curseforge": "Phosphor (Forge)"
+      },
+      "id": {
+        "curseforge": "318255"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "phosphor-forge-mc1.12.2-0.2.7-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2919/497/phosphor-forge-mc1.12.2-0.2.7-universal.jar",
+          "id": "2919497",
+          "parent_id": "318255",
+          "hashes": {
+            "sha1": "1c75738ecd4bc5f7021b2b23ea04602aac3d16ec",
+            "md5": "13f62131ab2fff6212301ee70f6bf5d8"
+          },
+          "required_dependencies": [],
+          "size": 920264,
+          "date_published": "2020-04-02T19:30:34.903Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "ydih4L8awjLpPWLw",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "placebo"
+      },
+      "name": {
+        "curseforge": "Placebo"
+      },
+      "id": {
+        "curseforge": "283644"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Placebo-1.12.2-1.6.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2694/382/Placebo-1.12.2-1.6.0.jar",
+          "id": "2694382",
+          "parent_id": "283644",
+          "hashes": {
+            "sha1": "0fbf049b5b431d52f18607fa1f1df09b3584aa6f",
+            "md5": "a9ecfa296b2b1203ed5a68ed6c01833a"
+          },
+          "required_dependencies": [],
+          "size": 76902,
+          "date_published": "2019-04-01T17:45:01.170Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "HZjHGTov56MTcWOt",
+      "pakku_links": [
+        "swfA7lU3oBAMfSYZ"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "platforms"
+      },
+      "name": {
+        "curseforge": "Platforms"
+      },
+      "id": {
+        "curseforge": "244786"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "platforms-1.12.0-1.4.6.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2616/61/platforms-1.12.0-1.4.6.jar",
+          "id": "2616061",
+          "parent_id": "244786",
+          "hashes": {
+            "sha1": "606b3841a5064fdc0a6480da6c19ad52662d9cd4",
+            "md5": "275771862b695668c709396e5338c4b8"
+          },
+          "required_dependencies": [
+            "71738"
+          ],
+          "size": 398642,
+          "date_published": "2018-09-12T02:55:03.343Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "UaPX0hM2cOX4Rxli",
+      "pakku_links": [
+        "16iRfD3NTJFE29Cm"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "plethora-peripherals"
+      },
+      "name": {
+        "curseforge": "Plethora Peripherals"
+      },
+      "id": {
+        "curseforge": "248425"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "plethora-1.12.2-1.2.3.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2858/569/plethora-1.12.2-1.2.3.jar",
+          "id": "2858569",
+          "parent_id": "248425",
+          "hashes": {
+            "sha1": "9d6854afb23e6c5646c6b644db0309adf04a20d8",
+            "md5": "78a16072602c903a32ca289678fa5409"
+          },
+          "required_dependencies": [
+            "282001"
+          ],
+          "size": 1097627,
+          "date_published": "2020-01-11T21:16:35.870Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "xk31Hs76vFq5aCfC",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "pneumaticcraft-repressurized"
+      },
+      "name": {
+        "curseforge": "PneumaticCraft: Repressurized"
+      },
+      "id": {
+        "curseforge": "281849"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "pneumaticcraft-repressurized-1.12.2-0.11.15-398.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2978/408/pneumaticcraft-repressurized-1.12.2-0.11.15-398.jar",
+          "id": "2978408",
+          "parent_id": "281849",
+          "hashes": {
+            "sha1": "0ca4d035905d835b5af7ecebafa29863abd96f56",
+            "md5": "5f4d912fddd62248a347b85fbcead602"
+          },
+          "required_dependencies": [],
+          "size": 9534851,
+          "date_published": "2020-06-12T09:50:33.200Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "Wd5sXTAFNT1cUaBk",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "psi"
+      },
+      "name": {
+        "curseforge": "Psi"
+      },
+      "id": {
+        "curseforge": "241665"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Psi-r1.1-78.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3085/917/Psi-r1.1-78.2.jar",
+          "id": "3085917",
+          "parent_id": "241665",
+          "hashes": {
+            "sha1": "c76503880249a7e92f99d0ef68637076c6844218",
+            "md5": "1051ee898742747e460a91e417a1c84d"
+          },
+          "required_dependencies": [
+            "250363"
+          ],
+          "size": 1760320,
+          "date_published": "2020-10-18T21:57:37.063Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "90ujB5hlU08zebds",
+      "pakku_links": [
+        "VqreyPzir4qfEsZP",
+        "Wd5sXTAFNT1cUaBk"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "psio"
+      },
+      "name": {
+        "curseforge": "Psio"
+      },
+      "id": {
+        "curseforge": "339394"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "psio-1.12.2-1.0.3.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3077/697/psio-1.12.2-1.0.3.jar",
+          "id": "3077697",
+          "parent_id": "339394",
+          "hashes": {
+            "sha1": "4c6e94c9b6bad0c4c8ff3cb83b0c9b8f5a9d4caa",
+            "md5": "787287d26bc9af787f9c0ea8e8ed2252"
+          },
+          "required_dependencies": [
+            "322344",
+            "241665"
+          ],
+          "size": 284507,
+          "date_published": "2020-10-12T15:05:08.157Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "54SRVMOTfzCmJ4aw",
+      "pakku_links": [
+        "ACQ9CnIdXKkUPQVT",
+        "Wd5sXTAFNT1cUaBk"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "psionic-peripherals"
+      },
+      "name": {
+        "curseforge": "Psionic Peripherals"
+      },
+      "id": {
+        "curseforge": "324813"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "psipherals-1.1.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2737/411/psipherals-1.1.0.jar",
+          "id": "2737411",
+          "parent_id": "324813",
+          "hashes": {
+            "sha1": "f870c8f923930c11b73d3ee9ef9f1b5123314048",
+            "md5": "b7a96a090b2e2d551fc9b848b8c923ad"
+          },
+          "required_dependencies": [
+            "241665",
+            "250363",
+            "252910",
+            "248453"
+          ],
+          "size": 167016,
+          "date_published": "2019-07-08T03:10:18.050Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "B4BOqg1uXY8631D9",
+      "pakku_links": [
+        "MnMlwS8t9y8RvSKq"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "rftools"
+      },
+      "name": {
+        "curseforge": "RFTools"
+      },
+      "id": {
+        "curseforge": "224641"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "rftools-1.12-7.73.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2861/573/rftools-1.12-7.73.jar",
+          "id": "2861573",
+          "parent_id": "224641",
+          "hashes": {
+            "sha1": "16a4e8c1907bdaac546ab3fd56904d202da427f3",
+            "md5": "3af6f5864243b044a8dd6f2cb1a4b0cf"
+          },
+          "required_dependencies": [
+            "233105"
+          ],
+          "size": 2895803,
+          "date_published": "2020-01-16T04:23:11.573Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "6VjtOXFKQpt2jFkv",
+      "pakku_links": [
+        "B4BOqg1uXY8631D9",
+        "MnMlwS8t9y8RvSKq"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "rftools-control"
+      },
+      "name": {
+        "curseforge": "RFTools Control"
+      },
+      "id": {
+        "curseforge": "250763"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "rftoolsctrl-1.12-2.0.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2705/813/rftoolsctrl-1.12-2.0.2.jar",
+          "id": "2705813",
+          "parent_id": "250763",
+          "hashes": {
+            "sha1": "1f69d5554351998c9df8a8bbc6ac139c4f6a10da",
+            "md5": "640e2b3241acde04684bd904829959ad"
+          },
+          "required_dependencies": [
+            "233105",
+            "224641"
+          ],
+          "size": 600728,
+          "date_published": "2019-05-01T04:37:55.937Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "HKtaXD0EaNEFIBLO",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "rftools-dimensions"
+      },
+      "name": {
+        "curseforge": "RFTools Dimensions"
+      },
+      "id": {
+        "curseforge": "240950"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "rftoolsdim-1.12-5.71.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2707/390/rftoolsdim-1.12-5.71.jar",
+          "id": "2707390",
+          "parent_id": "240950",
+          "hashes": {
+            "sha1": "b81ef316b40bf3a0aad41be0903563ef965ca289",
+            "md5": "ee4db68d6afee08ec383f525a331ef53"
+          },
+          "required_dependencies": [
+            "233105",
+            "224641"
+          ],
+          "size": 1682421,
+          "date_published": "2019-05-05T06:08:54.357Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "KbQW4EadP1kEK061",
+      "pakku_links": [
+        "MnMlwS8t9y8RvSKq"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "rftools-power"
+      },
+      "name": {
+        "curseforge": "RFTools Power"
+      },
+      "id": {
+        "curseforge": "290209"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "rftoolspower-1.12-1.2.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2704/404/rftoolspower-1.12-1.2.0.jar",
+          "id": "2704404",
+          "parent_id": "290209",
+          "hashes": {
+            "sha1": "5b9d525fdec2100f9e651e55a69a28c2244e8f3c",
+            "md5": "afd405e1ba3857a4bff72c394c3540af"
+          },
+          "required_dependencies": [
+            "233105"
+          ],
+          "size": 148083,
+          "date_published": "2019-04-27T18:20:57.407Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "UzCZGAeYpLs20byW",
+      "pakku_links": [
+        "32XAK7IerwKseqIE"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "rsinfinitewireless"
+      },
+      "name": {
+        "curseforge": "RSInfiniteWireless"
+      },
+      "id": {
+        "curseforge": "318823"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "rsinfinitewireless-1.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2695/806/rsinfinitewireless-1.2.jar",
+          "id": "2695806",
+          "parent_id": "318823",
+          "hashes": {
+            "sha1": "909de539134bd8e3425d5e88e84b32daac868f53",
+            "md5": "50c7d351537ce4a900e4bb34f8ba8028"
+          },
+          "required_dependencies": [
+            "243076"
+          ],
+          "size": 25875,
+          "date_published": "2019-04-05T17:36:37.550Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "a7J10ikszJaMDJtA",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "railcraft"
+      },
+      "name": {
+        "curseforge": "Railcraft"
+      },
+      "id": {
+        "curseforge": "51195"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "railcraft-12.0.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2687/757/railcraft-12.0.0.jar",
+          "id": "2687757",
+          "parent_id": "51195",
+          "hashes": {
+            "sha1": "ea2085a509b816bb9a3cdd79f2f44175b588737a",
+            "md5": "b6f0592e8f5c24d07fe065f1c97c8fda"
+          },
+          "required_dependencies": [],
+          "size": 5541089,
+          "date_published": "2019-03-16T01:28:54.830Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "aKpPLTITCvXCqSBg",
+      "pakku_links": [
+        "Wd5sXTAFNT1cUaBk"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "random-psideas"
+      },
+      "name": {
+        "curseforge": "Random PSIdeas"
+      },
+      "id": {
+        "curseforge": "302313"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "rpsideas-2.4.4.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3215/550/rpsideas-2.4.4.jar",
+          "id": "3215550",
+          "parent_id": "302313",
+          "hashes": {
+            "sha1": "517dd3542be815f2b7da062a21af155cf1843dc4",
+            "md5": "ab1105c495a62a7e0aac5dc1ec945265"
+          },
+          "required_dependencies": [
+            "252910",
+            "248453",
+            "250363",
+            "241665"
+          ],
+          "size": 1175151,
+          "date_published": "2021-02-24T15:37:10.983Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "hmJr9cbwJEvgxppv",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "ranged-pumps"
+      },
+      "name": {
+        "curseforge": "Ranged Pumps"
+      },
+      "id": {
+        "curseforge": "247496"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "rangedpumps-0.5.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2441/326/rangedpumps-0.5.jar",
+          "id": "2441326",
+          "parent_id": "247496",
+          "hashes": {
+            "sha1": "839d16b7fffaf5d3de561ca4356f08fb916b403a",
+            "md5": "29512482818fe06791e9af63c611e4b2"
+          },
+          "required_dependencies": [],
+          "size": 21519,
+          "date_published": "2017-06-25T14:27:11.230Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "lL1F4Cv3PSMBNkw1",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "reborncore"
+      },
+      "name": {
+        "curseforge": "Reborn Core"
+      },
+      "id": {
+        "curseforge": "237903"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "RebornCore-1.12.2-3.19.4.529-universal.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2966/845/RebornCore-1.12.2-3.19.4.529-universal.jar",
+          "id": "2966845",
+          "parent_id": "237903",
+          "hashes": {
+            "sha1": "f5bc3200122aa97007bd03229d0e1ec1aa8f6764",
+            "md5": "8d5500c19c06b758705071ab9c64d812"
+          },
+          "required_dependencies": [],
+          "size": 2429780,
+          "date_published": "2020-05-27T15:53:42.540Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "ZxiOSr3tLVO5RFpO",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "redstone-flux"
+      },
+      "name": {
+        "curseforge": "Redstone Flux"
+      },
+      "id": {
+        "curseforge": "270789"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "RedstoneFlux-1.12-2.1.1.1-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2920/436/RedstoneFlux-1.12-2.1.1.1-universal.jar",
+          "id": "2920436",
+          "parent_id": "270789",
+          "hashes": {
+            "sha1": "7835c1dcc006e5d4a406a6b0615012b825e25044",
+            "md5": "93b1715f05be1878da93fca36dd37f2a"
+          },
+          "required_dependencies": [],
+          "size": 31802,
+          "date_published": "2020-04-03T23:52:41.640Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "32XAK7IerwKseqIE",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "refined-storage"
+      },
+      "name": {
+        "curseforge": "Refined Storage"
+      },
+      "id": {
+        "curseforge": "243076"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "refinedstorage-1.6.16.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2940/914/refinedstorage-1.6.16.jar",
+          "id": "2940914",
+          "parent_id": "243076",
+          "hashes": {
+            "sha1": "007c8fb5bcc2bb99b7bbb055440e20b276251d77",
+            "md5": "0b5e41f29c3ceb1db560531fef9f55a2"
+          },
+          "required_dependencies": [],
+          "size": 1912377,
+          "date_published": "2020-04-26T10:32:58.997Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "LGmdqck1hjDMb16u",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "refined-storage-addons"
+      },
+      "name": {
+        "curseforge": "Refined Storage Addons"
+      },
+      "id": {
+        "curseforge": "272302"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "refinedstorageaddons-0.4.5.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2941/10/refinedstorageaddons-0.4.5.jar",
+          "id": "2941010",
+          "parent_id": "272302",
+          "hashes": {
+            "sha1": "61cd5c8a76ab157cb4f4633e9de9ddfa68366948",
+            "md5": "d840373cb0ce3752e92c3840f64d8d90"
+          },
+          "required_dependencies": [
+            "243076"
+          ],
+          "size": 26804,
+          "date_published": "2020-04-26T12:50:07.137Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "07XTY5DyGfb859Ui",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "rs-requestify"
+      },
+      "name": {
+        "curseforge": "Refined Storage: Requestify"
+      },
+      "id": {
+        "curseforge": "307788"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "refinedstoragerequestify-1.12.2-1.0.2-3.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2696/433/refinedstoragerequestify-1.12.2-1.0.2-3.jar",
+          "id": "2696433",
+          "parent_id": "307788",
+          "hashes": {
+            "sha1": "85fd1c848af45c9b26ae6bc2f00c98636f198723",
+            "md5": "6df57ccf0a4b75cd23ea10d76acb16ab"
+          },
+          "required_dependencies": [
+            "243076"
+          ],
+          "size": 28038,
+          "date_published": "2019-04-07T12:02:32.820Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "xAGxWMcFAq9Cl4tN",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "reliquary-reincarnations"
+      },
+      "name": {
+        "curseforge": "Reliquary Reincarnations"
+      },
+      "id": {
+        "curseforge": "241319"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Reliquary-1.12.2-1.3.4.796.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2761/319/Reliquary-1.12.2-1.3.4.796.jar",
+          "id": "2761319",
+          "parent_id": "241319",
+          "hashes": {
+            "sha1": "70782d1b9bfa4e5ffc62827daf4d82fcb5e4fddf",
+            "md5": "acd6db4d0449a588f651a63480c4b435"
+          },
+          "required_dependencies": [],
+          "size": 1247278,
+          "date_published": "2019-08-13T20:36:18.267Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "t1I9bbYKFxhuGSvK",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "serene-seasons"
+      },
+      "name": {
+        "curseforge": "Serene Seasons"
+      },
+      "id": {
+        "curseforge": "291874"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "SereneSeasons-1.12.2-1.2.18-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2799/213/SereneSeasons-1.12.2-1.2.18-universal.jar",
+          "id": "2799213",
+          "parent_id": "291874",
+          "hashes": {
+            "sha1": "05acc4faf6f5ca31215599c0ebf778ba18a9121b",
+            "md5": "ef89fab62d1914ea0e25d2c31b453695"
+          },
+          "required_dependencies": [],
+          "size": 185187,
+          "date_published": "2019-09-30T19:47:11.457Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "sSRcpP3xhGNmG0l1",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "shadowfacts-forgelin"
+      },
+      "name": {
+        "curseforge": "Shadowfacts' Forgelin"
+      },
+      "id": {
+        "curseforge": "248453"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Forgelin-1.8.4.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2785/465/Forgelin-1.8.4.jar",
+          "id": "2785465",
+          "parent_id": "248453",
+          "hashes": {
+            "sha1": "7a87553fcb808a45d9c7e03f113b355ac7fd10d7",
+            "md5": "2da79fce72265eab0541e565636d389d"
+          },
+          "required_dependencies": [],
+          "size": 6278399,
+          "date_published": "2019-09-13T20:25:19.377Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "swfA7lU3oBAMfSYZ",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "shetiphiancore"
+      },
+      "name": {
+        "curseforge": "ShetiPhianCore"
+      },
+      "id": {
+        "curseforge": "71738"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "shetiphiancore-1.12.0-3.5.9.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2661/618/shetiphiancore-1.12.0-3.5.9.jar",
+          "id": "2661618",
+          "parent_id": "71738",
+          "hashes": {
+            "sha1": "d345402a63b14554e81ca546f1b64285d3ecb7b6",
+            "md5": "0b44614578a9b52f1b5a75e312fdcf23"
+          },
+          "required_dependencies": [],
+          "size": 406772,
+          "date_published": "2019-01-18T10:51:10.353Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "7bz96BePOYVrsnXi",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "simpleharvest"
+      },
+      "name": {
+        "curseforge": "SimpleHarvest"
+      },
+      "id": {
+        "curseforge": "240783"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Harvest-1.12-1.2.8-25.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2897/811/Harvest-1.12-1.2.8-25.jar",
+          "id": "2897811",
+          "parent_id": "240783",
+          "hashes": {
+            "sha1": "b1549cc139a1cd74f2f13e03831a7d0319914fe3",
+            "md5": "fcd5665ecb7d1f673302cbd2217af2bd"
+          },
+          "required_dependencies": [],
+          "size": 16993,
+          "date_published": "2020-03-10T01:12:14.830Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "ljnC08NMCS8aVVb9",
+      "pakku_links": [
+        "lL1F4Cv3PSMBNkw1"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "steves-carts-reborn"
+      },
+      "name": {
+        "curseforge": "Steve's Carts Reborn"
+      },
+      "id": {
+        "curseforge": "253462"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "StevesCarts-1.12.2-2.4.32.137.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2834/651/StevesCarts-1.12.2-2.4.32.137.jar",
+          "id": "2834651",
+          "parent_id": "253462",
+          "hashes": {
+            "sha1": "4b51d6abd0236f7b4df39a897e91577ff415c355",
+            "md5": "12364b6c528fe49af3c9d6cfb6cc4117"
+          },
+          "required_dependencies": [
+            "237903"
+          ],
+          "size": 2475522,
+          "date_published": "2019-11-30T09:26:20.800Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "jfPz2rt3xinSeSgt",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "structurize"
+      },
+      "name": {
+        "curseforge": "Structurize"
+      },
+      "id": {
+        "curseforge": "298744"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "structurize-1.12.2-0.10.277-RELEASE.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2901/463/structurize-1.12.2-0.10.277-RELEASE.jar",
+          "id": "2901463",
+          "parent_id": "298744",
+          "hashes": {
+            "sha1": "045d25947539dbb830987ec658c10e0d111c74f3",
+            "md5": "8d37ce0cc825a9ec44b38e81597917ce"
+          },
+          "required_dependencies": [],
+          "size": 1133312,
+          "date_published": "2020-03-14T09:50:56.740Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "HV8fZBqV2dsnrkZW",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "tesla-core-lib"
+      },
+      "name": {
+        "curseforge": "Tesla Core Lib"
+      },
+      "id": {
+        "curseforge": "254602"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "tesla-core-lib-1.12.2-1.0.17.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2891/841/tesla-core-lib-1.12.2-1.0.17.jar",
+          "id": "2891841",
+          "parent_id": "254602",
+          "hashes": {
+            "sha1": "03b815d5955845be96a13a80f1d8b7ba8c6f4520",
+            "md5": "6c76ff8a9251852d00d9a648e72ad25c"
+          },
+          "required_dependencies": [
+            "248453"
+          ],
+          "size": 1138988,
+          "date_published": "2020-02-29T10:45:36.973Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "v3kvA0PbsXOM1DJP",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "texfix"
+      },
+      "name": {
+        "curseforge": "TexFix"
+      },
+      "id": {
+        "curseforge": "283344"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "TexFix V-1.12-4.0.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2518/68/TexFix V-1.12-4.0.jar",
+          "id": "2518068",
+          "parent_id": "283344",
+          "hashes": {
+            "sha1": "aa3ea97bdad05ac3c7b1d53b91ed71188e0b20b2",
+            "md5": "241a28a767464fa15f9bd642c2d9f673"
+          },
+          "required_dependencies": [],
+          "size": 7052,
+          "date_published": "2018-01-08T10:05:45.230Z"
+        }
+      ],
+      "side": "CLIENT"
+    },
+    {
+      "pakku_id": "nY8j4IJYoO9O0hyi",
+      "pakku_links": [
+        "2eeuRrLERHNgJlhl"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "thaumcraft"
+      },
+      "name": {
+        "curseforge": "Thaumcraft"
+      },
+      "id": {
+        "curseforge": "223628"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Thaumcraft-1.12.2-6.1.BETA26.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2629/23/Thaumcraft-1.12.2-6.1.BETA26.jar",
+          "id": "2629023",
+          "parent_id": "223628",
+          "hashes": {
+            "sha1": "fe0899048f1796df04e9727bbf1898df30492a00",
+            "md5": "3b13783ccaafb5d5b9ce8cb85e87fff6"
+          },
+          "required_dependencies": [
+            "227083"
+          ],
+          "size": 11360786,
+          "date_published": "2018-10-18T07:31:06.420Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "SwWvMMoimDfKzQeb",
+      "pakku_links": [
+        "2eeuRrLERHNgJlhl"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "thaumic-augmentation"
+      },
+      "name": {
+        "curseforge": "Thaumic Augmentation"
+      },
+      "id": {
+        "curseforge": "319441"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ThaumicAugmentation-1.12.2-2.0.13.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3148/983/ThaumicAugmentation-1.12.2-2.0.13.jar",
+          "id": "3148983",
+          "parent_id": "319441",
+          "hashes": {
+            "sha1": "e3031ec70ec6205bd22e3c285de087d4967434b8",
+            "md5": "1b04b96c6c068c84923c7ec2e14dab43"
+          },
+          "required_dependencies": [
+            "223628",
+            "227083"
+          ],
+          "size": 7532043,
+          "date_published": "2020-12-25T19:29:31.263Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "Zb0bWw5BbSKpVzIp",
+      "pakku_links": [
+        "nY8j4IJYoO9O0hyi"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "thaumcraft-inventory-scanning"
+      },
+      "name": {
+        "curseforge": "Thaumic Inventory Scanning (Thaumcraft Addon)"
+      },
+      "id": {
+        "curseforge": "238003"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ThaumicInventoryScanning_1.12.2-2.0.10.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2559/89/ThaumicInventoryScanning_1.12.2-2.0.10.jar",
+          "id": "2559089",
+          "parent_id": "238003",
+          "hashes": {
+            "sha1": "639253ac9c8aa30efaadeb9893ebb77d1b96a64c",
+            "md5": "06a0c80b784a340e1f9a91e104edb644"
+          },
+          "required_dependencies": [
+            "223628"
+          ],
+          "size": 17224,
+          "date_published": "2018-05-06T14:56:15.563Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "x9wA31fLsgZIc5T6",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "aether"
+      },
+      "name": {
+        "curseforge": "The Aether"
+      },
+      "id": {
+        "curseforge": "255308"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "aether-1.12.2-v1.5.3.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3280/119/aether-1.12.2-v1.5.3.2.jar",
+          "id": "3280119",
+          "parent_id": "255308",
+          "hashes": {
+            "sha1": "71f0e3d9ca44dc4ea9b94b404d20f3852dbbfe76",
+            "md5": "99f1254bbb2f683dd0aabe301986e77d"
+          },
+          "required_dependencies": [],
+          "size": 14733287,
+          "date_published": "2021-04-17T19:35:51.073Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "eMk3dl9DZvw97xTi",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "the-framework"
+      },
+      "name": {
+        "curseforge": "The Framework"
+      },
+      "id": {
+        "curseforge": "279748"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "TheFramework-1.12.2-1.0.1-build-T23.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2550/450/TheFramework-1.12.2-1.0.1-build-T23.jar",
+          "id": "2550450",
+          "parent_id": "279748",
+          "hashes": {
+            "sha1": "1ecfca979174e6d83672566159a7501ab4170461",
+            "md5": "0bc7d2c7552bbaf28bfd95014590ef35"
+          },
+          "required_dependencies": [],
+          "size": 208709,
+          "date_published": "2018-04-10T08:50:38.623Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "9HEln7jnPFnrWCTf",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "the-twilight-forest"
+      },
+      "name": {
+        "curseforge": "The Twilight Forest"
+      },
+      "id": {
+        "curseforge": "227639"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "twilightforest-1.12.2-3.11.1021-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3051/450/twilightforest-1.12.2-3.11.1021-universal.jar",
+          "id": "3051450",
+          "parent_id": "227639",
+          "hashes": {
+            "sha1": "a4c2d01f98350fe41374666db8e1419f770a1609",
+            "md5": "0933760943721154f3208782306f04d6"
+          },
+          "required_dependencies": [
+            "306770",
+            "267602"
+          ],
+          "size": 28721862,
+          "date_published": "2020-09-07T07:22:03.907Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "ViYjHMM8MAIcZUv6",
+      "pakku_links": [
+        "2PVvAsn07WPL1vfh"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "thermal-cultivation"
+      },
+      "name": {
+        "curseforge": "Thermal Cultivation"
+      },
+      "id": {
+        "curseforge": "271835"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ThermalCultivation-1.12.2-0.3.6.1-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2920/437/ThermalCultivation-1.12.2-0.3.6.1-universal.jar",
+          "id": "2920437",
+          "parent_id": "271835",
+          "hashes": {
+            "sha1": "4aef97dad21a3b8cd6cce7bcf601b41574cb22ff",
+            "md5": "28970430074736ae6efbe4f7c353b30a"
+          },
+          "required_dependencies": [
+            "222880"
+          ],
+          "size": 98845,
+          "date_published": "2020-04-03T23:53:05.083Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "siBhALGo2iEfWr3I",
+      "pakku_links": [
+        "lGTYG9uPoZ8chud7"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "thermal-dynamics"
+      },
+      "name": {
+        "curseforge": "Thermal Dynamics"
+      },
+      "id": {
+        "curseforge": "227443"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ThermalDynamics-1.12.2-2.5.6.1-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2920/505/ThermalDynamics-1.12.2-2.5.6.1-universal.jar",
+          "id": "2920505",
+          "parent_id": "227443",
+          "hashes": {
+            "sha1": "691d7fafc4e104e41b878d8e1ce885785c995840",
+            "md5": "38a0c024f5775b0cf783de839033f8db"
+          },
+          "required_dependencies": [
+            "242818",
+            "222880"
+          ],
+          "size": 728082,
+          "date_published": "2020-04-04T01:41:38.093Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "87iDXaAukap41Rce",
+      "pakku_links": [
+        "lGTYG9uPoZ8chud7"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "thermal-expansion"
+      },
+      "name": {
+        "curseforge": "Thermal Expansion"
+      },
+      "id": {
+        "curseforge": "69163"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ThermalExpansion-1.12.2-5.5.7.1-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2926/431/ThermalExpansion-1.12.2-5.5.7.1-universal.jar",
+          "id": "2926431",
+          "parent_id": "69163",
+          "hashes": {
+            "sha1": "3568d977c90987c58ad2c7cb3837c4ac8de49216",
+            "md5": "0bf91e166b05e83d22455a9c7ec395bb"
+          },
+          "required_dependencies": [
+            "242818",
+            "222880"
+          ],
+          "size": 2345139,
+          "date_published": "2020-04-10T18:25:47.910Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "2PVvAsn07WPL1vfh",
+      "pakku_links": [
+        "Qnkz7AN2IOrJNaWL",
+        "32elyzlg2zaRZX09"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "thermal-foundation"
+      },
+      "name": {
+        "curseforge": "Thermal Foundation"
+      },
+      "id": {
+        "curseforge": "222880"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ThermalFoundation-1.12.2-2.6.7.1-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2926/428/ThermalFoundation-1.12.2-2.6.7.1-universal.jar",
+          "id": "2926428",
+          "parent_id": "222880",
+          "hashes": {
+            "sha1": "6bd93897638fd68794cae17c9520b68a85fc97d0",
+            "md5": "6eca041bbf28949b60ecf1179d561156"
+          },
+          "required_dependencies": [
+            "69162",
+            "271384"
+          ],
+          "size": 2219736,
+          "date_published": "2020-04-10T18:25:27.030Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "s7H6mefuSHAa8KdF",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "thermal-innovation"
+      },
+      "name": {
+        "curseforge": "Thermal Innovation"
+      },
+      "id": {
+        "curseforge": "291737"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "ThermalInnovation-1.12.2-0.3.6.1-universal.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2920/441/ThermalInnovation-1.12.2-0.3.6.1-universal.jar",
+          "id": "2920441",
+          "parent_id": "291737",
+          "hashes": {
+            "sha1": "a2603c82d0deefef67b3708fd79fd1e813b4d080",
+            "md5": "320accf690ccc1c8a23679beb63fb615"
+          },
+          "required_dependencies": [
+            "222880"
+          ],
+          "size": 182379,
+          "date_published": "2020-04-03T23:54:47.553Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "Yhyj62jWXGbt1kQ2",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "tickcentral"
+      },
+      "name": {
+        "curseforge": "TickCentral"
+      },
+      "id": {
+        "curseforge": "377201"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "TickCentral-3.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3140/670/TickCentral-3.2.jar",
+          "id": "3140670",
+          "parent_id": "377201",
+          "hashes": {
+            "sha1": "79bcdbd58175111c7541a08e8d512ba6bf6ceb93",
+            "md5": "3d92957c560795cf2107c491dc1eb2ed"
+          },
+          "required_dependencies": [],
+          "size": 53554,
+          "date_published": "2020-12-16T20:31:24.670Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "aw3oAgX9Xi0DVEoK",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "tinkers-construct"
+      },
+      "name": {
+        "curseforge": "Tinkers Construct"
+      },
+      "id": {
+        "curseforge": "74072"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "TConstruct-1.12.2-2.13.0.183.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2902/483/TConstruct-1.12.2-2.13.0.183.jar",
+          "id": "2902483",
+          "parent_id": "74072",
+          "hashes": {
+            "sha1": "e37e1f05ad0eaf567497ce655bc877dc1778bd0f",
+            "md5": "710d64342d41042b7d6ced891448e727"
+          },
+          "required_dependencies": [
+            "74924"
+          ],
+          "size": 4023372,
+          "date_published": "2020-03-15T17:02:37.370Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "PAlMEh2vodNtkY8r",
+      "pakku_links": [
+        "aw3oAgX9Xi0DVEoK"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "tinkers-tool-leveling"
+      },
+      "name": {
+        "curseforge": "Tinkers' Tool Leveling"
+      },
+      "id": {
+        "curseforge": "250957"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "TinkerToolLeveling-1.12.2-1.1.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2630/860/TinkerToolLeveling-1.12.2-1.1.0.jar",
+          "id": "2630860",
+          "parent_id": "250957",
+          "hashes": {
+            "sha1": "69705dd5de7c9cd54f6fdb8198b959f93b7d1400",
+            "md5": "f9253fe86c6649afbf49d221c71ba19a"
+          },
+          "required_dependencies": [
+            "74072",
+            "74924"
+          ],
+          "size": 95850,
+          "date_published": "2018-10-23T17:43:40.243Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "LyvcMEjGMBannPpl",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "torchmaster"
+      },
+      "name": {
+        "curseforge": "Torchmaster"
+      },
+      "id": {
+        "curseforge": "254268"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "torchmaster_1.12.2-1.8.4.84.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3051/236/torchmaster_1.12.2-1.8.4.84.jar",
+          "id": "3051236",
+          "parent_id": "254268",
+          "hashes": {
+            "sha1": "6a9f4051d05a2cb1528262955097a9fd7dca5d13",
+            "md5": "e747c087c45e362f9cf497d008a367eb"
+          },
+          "required_dependencies": [],
+          "size": 168301,
+          "date_published": "2020-09-06T21:37:54.247Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "rhlgja8S9B4J7nSS",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "unidict"
+      },
+      "name": {
+        "curseforge": "UniDict"
+      },
+      "id": {
+        "curseforge": "244258"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "UniDict-1.12.2-3.0.8.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3268/501/UniDict-1.12.2-3.0.8.jar",
+          "id": "3268501",
+          "parent_id": "244258",
+          "hashes": {
+            "sha1": "32b5738b65ca70d934b3345ac4adb2b2dc183c9c",
+            "md5": "a620d9d19149607e3903d8f69e862cfb"
+          },
+          "required_dependencies": [
+            "253043"
+          ],
+          "size": 220064,
+          "date_published": "2021-04-07T18:23:06.427Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "srAiSSrdr33z9wzU",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "unloader"
+      },
+      "name": {
+        "curseforge": "Unloader"
+      },
+      "id": {
+        "curseforge": "286230"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "unloader-1.2.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2572/528/unloader-1.2.0.jar",
+          "id": "2572528",
+          "parent_id": "286230",
+          "hashes": {
+            "sha1": "6c615f6bd2dcd9ad30cb69422fd3241ee6f45816",
+            "md5": "c13b3a2c4ed9537e4f64f7c9bbde64f3"
+          },
+          "required_dependencies": [],
+          "size": 6396,
+          "date_published": "2018-06-14T02:59:29.313Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "yymBzG84bx0upuyx",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "valkyrielib"
+      },
+      "name": {
+        "curseforge": "ValkyrieLib"
+      },
+      "id": {
+        "curseforge": "245480"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "valkyrielib-1.12.2-2.0.20.1.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "beta",
+          "url": "https://edge.forgecdn.net/files/2691/542/valkyrielib-1.12.2-2.0.20.1.jar",
+          "id": "2691542",
+          "parent_id": "245480",
+          "hashes": {
+            "sha1": "e640e231cb83ea9ff7cda8710e6d7c44467b9658",
+            "md5": "e9bfd5d4274395d87c0bea745a37223a"
+          },
+          "required_dependencies": [],
+          "size": 733580,
+          "date_published": "2019-03-25T06:57:26.897Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "xZNrftQLCiIQD4Dp",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "vanillafix"
+      },
+      "name": {
+        "curseforge": "VanillaFix"
+      },
+      "id": {
+        "curseforge": "292785"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "VanillaFix-1.0.10-150.jar",
+          "mc_versions": [
+            "1.12.1",
+            "1.12",
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2915/154/VanillaFix-1.0.10-150.jar",
+          "id": "2915154",
+          "parent_id": "292785",
+          "hashes": {
+            "sha1": "646fc28aa81773662e33a3b447e830b816528fc9",
+            "md5": "a74aaab68100e03f54e35d1007d50169"
+          },
+          "required_dependencies": [],
+          "size": 1025896,
+          "date_published": "2020-03-28T20:11:04.723Z"
+        }
+      ],
+      "side": "CLIENT"
+    },
+    {
+      "pakku_id": "uqZBXmcboaDrVZWJ",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "wanionlib"
+      },
+      "name": {
+        "curseforge": "WanionLib"
+      },
+      "id": {
+        "curseforge": "253043"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "WanionLib-1.12.2-2.5.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3064/112/WanionLib-1.12.2-2.5.jar",
+          "id": "3064112",
+          "parent_id": "253043",
+          "hashes": {
+            "sha1": "71bb7ba2feed94a3cad90615ddece2d2ed8a7ab0",
+            "md5": "fb29157afa23a5d00fc68185712fa1cf"
+          },
+          "required_dependencies": [],
+          "size": 180135,
+          "date_published": "2020-09-24T22:49:19.617Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "Au4kdW1W8IN4fww9",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "waystones"
+      },
+      "name": {
+        "curseforge": "Waystones"
+      },
+      "id": {
+        "curseforge": "245755"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Waystones_1.12.2-4.1.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2859/589/Waystones_1.12.2-4.1.0.jar",
+          "id": "2859589",
+          "parent_id": "245755",
+          "hashes": {
+            "sha1": "877a5cd3ed8e3f29e900b74c8c5400ee6e43c3bf",
+            "md5": "5159122949ffb79b80a341135673e8f8"
+          },
+          "required_dependencies": [],
+          "size": 178994,
+          "date_published": "2020-01-13T16:08:12.160Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "eVMWSBhCTV02vSdu",
+      "pakku_links": [
+        "MnMlwS8t9y8RvSKq"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "xnet"
+      },
+      "name": {
+        "curseforge": "XNet"
+      },
+      "id": {
+        "curseforge": "260912"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "xnet-1.12-1.8.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2745/852/xnet-1.12-1.8.2.jar",
+          "id": "2745852",
+          "parent_id": "260912",
+          "hashes": {
+            "sha1": "085f5aef1d407f815028e5ecc87265cc5d8142e6",
+            "md5": "13935bce3f6b827aa19567a81e5be38f"
+          },
+          "required_dependencies": [
+            "233105"
+          ],
+          "size": 496307,
+          "date_published": "2019-07-22T03:34:28.447Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "ckTI9jGaNFraiYr6",
+      "pakku_links": [
+        "EABbg7REpFIYu6sf"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "yabba"
+      },
+      "name": {
+        "curseforge": "YABBA"
+      },
+      "id": {
+        "curseforge": "255177"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "YABBA-1.1.2.54.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2819/161/YABBA-1.1.2.54.jar",
+          "id": "2819161",
+          "parent_id": "255177",
+          "hashes": {
+            "sha1": "a55cc1892d54b37e3a6c6c59cbb6e3b18f2d3f00",
+            "md5": "2f8fdd44100dd43f185d82d8fa60619a"
+          },
+          "required_dependencies": [
+            "237167"
+          ],
+          "size": 232794,
+          "date_published": "2019-10-30T22:11:31.653Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "N1TMBVJPta6n3ngl",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "zerocore"
+      },
+      "name": {
+        "curseforge": "ZeroCore 2"
+      },
+      "id": {
+        "curseforge": "247921"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "zerocore-1.12.2-0.1.2.9.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/3194/743/zerocore-1.12.2-0.1.2.9.jar",
+          "id": "3194743",
+          "parent_id": "247921",
+          "hashes": {
+            "sha1": "bc87c72b3aac54367b6641f9dbd41f6a218043cd",
+            "md5": "8e15e85a8975db0f7a2285f336b47688"
+          },
+          "required_dependencies": [],
+          "size": 227426,
+          "date_published": "2021-02-06T15:37:10.737Z"
+        }
+      ],
+      "side": "BOTH"
+    },
+    {
+      "pakku_id": "qxTDbnUxqmhe4tCb",
+      "type": "MOD",
+      "slug": {
+        "curseforge": "project-316398"
+      },
+      "name": {
+        "curseforge": "project-316398"
+      },
+      "id": {
+        "curseforge": "316398"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "Simple Parts-Content Pack-1.12.2-5.5.2.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2684/690/Simple Parts-Content Pack-1.12.2-5.5.2.jar",
+          "id": "2684690",
+          "parent_id": "316398",
+          "hashes": {
+            "sha1": "3bd27532a0a6e9eb55168607a2350513540717ee",
+            "md5": "9cd6b1cb9f70d08663c690c0da718bad"
+          },
+          "required_dependencies": [],
+          "size": 234016,
+          "date_published": "2019-03-08T11:16:06.533Z"
+        }
+      ]
+    },
+    {
+      "pakku_id": "ve6FMlzPLEHHZiLh",
+      "pakku_links": [
+        "aw3oAgX9Xi0DVEoK"
+      ],
+      "type": "MOD",
+      "slug": {
+        "curseforge": "plusticminusbad"
+      },
+      "name": {
+        "curseforge": "xXx_MoreToolMats_xXx (a PlusTiC fork without the evil, and apparently some new bugs idk)"
+      },
+      "id": {
+        "curseforge": "376903"
+      },
+      "files": [
+        {
+          "type": "curseforge",
+          "file_name": "plustic-8.0.1.0.jar",
+          "mc_versions": [
+            "1.12.2"
+          ],
+          "loaders": [
+            "forge"
+          ],
+          "release_type": "release",
+          "url": "https://edge.forgecdn.net/files/2934/706/plustic-8.0.1.0.jar",
+          "id": "2934706",
+          "parent_id": "376903",
+          "hashes": {
+            "sha1": "5ec1e5af205941ee6b964fbb0e1e879adbf41e86",
+            "md5": "52e83f6b661625f1c0f9ac03f3d197dc"
+          },
+          "required_dependencies": [
+            "74072"
+          ],
+          "size": 546262,
+          "date_published": "2020-04-19T15:36:05.387Z"
+        }
+      ]
+    }
+  ],
+  "lockfile_version": 2
+}
