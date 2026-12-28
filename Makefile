@@ -3,6 +3,11 @@ PAKKU_VERSION := 1.6.0
 JAR := tools/pakku.jar
 RUN = cd modded/$(PACK) && java -jar ../../$(JAR)
 
+ifneq ($(wildcard .env),)
+include .env
+export CURSEFORGE_API_KEY
+endif
+
 .PHONY: add rm update status ls fetch export pakku
 
 add rm update: $(JAR)
