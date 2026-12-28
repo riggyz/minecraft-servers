@@ -2,5 +2,8 @@
 /mods/
 /resourcepacks/
 /shaderpacks/*.zip
-/datapacks/Supplementaries Compat*.zip
+/datapacks/
 /build/
+
+# Packs that Pakku cannot download live in .pakku/overrides/.
+# "pakku fetch" deletes any other zip from the folders above.

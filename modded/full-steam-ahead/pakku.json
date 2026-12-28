@@ -6,7 +6,6 @@
   "overrides": [
     "config",
     "defaultconfigs",
-    "datapacks",
     "global_packs",
     "credits.txt"
   ],
