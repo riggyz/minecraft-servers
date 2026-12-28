@@ -1,7 +1,8 @@
 PACK ?= full-steam-ahead
 PAKKU_VERSION := 1.6.0
 JAR := tools/pakku.jar
-RUN = cd modded/$(PACK) && java -jar ../../$(JAR)
+PACK_DIR = $(firstword $(wildcard modded/$(PACK) vanilla/$(PACK)))
+RUN = cd $(PACK_DIR) && java -jar ../../$(JAR)
 
 ifneq ($(wildcard .env),)
 include .env
