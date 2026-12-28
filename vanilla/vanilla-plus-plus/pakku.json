@@ -1,0 +1,13 @@
+{
+  "name": "Vanilla++",
+  "version": "1.0.0",
+  "description": "My vanilla++ modpack! Just adds visual flare and some QoL things to vanilla.",
+  "author": "Riggyz",
+  "overrides": [
+    "config"
+  ],
+  "client_overrides": [
+    "shaderpacks/*.txt"
+  ],
+  "export_server_side_projects_to_client": true
+}
