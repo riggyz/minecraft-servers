@@ -1,0 +1,18 @@
+Vanilla Tweaks Resource Pack
+Version: 1.20
+Packs:
+	CircularSunandMoon
+	TwinklingStars
+	ShorterTallGrass
+	ShorterGrass
+	TuffBG
+	SmootherFont
+	WitherHearts
+	PingColorIndicator
+	TransparentPumpkin
+	TransparentSpyglassOverlay
+	Age25Kelp
+	GroovyLevers
+	StickyPistonSides
+	HDShieldBanners
+	BetterParticles
