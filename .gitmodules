@@ -1,0 +1,3 @@
+[submodule "modded/full-steam-ahead/global_packs/gamerville-compat-tweaks"]
+	path = modded/full-steam-ahead/global_packs/gamerville-compat-tweaks
+	url = https://github.com/riggyz/gamerville-compat-tweaks

@@ -1,0 +1,31 @@
+{
+  "name": "Gamerville Full Steam Ahead",
+  "version": "2.1.5",
+  "description": "A Create modpack built around larger worlds and vehicles.",
+  "author": "Riggyz",
+  "overrides": [
+    "config",
+    "defaultconfigs",
+    "datapacks",
+    "global_packs",
+    "credits.txt"
+  ],
+  "client_overrides": [
+    "shaderpacks/*.txt"
+  ],
+  "export_server_side_projects_to_client": true,
+  "projects": {
+    "auto-restart": {
+      "export": false
+    },
+    "chunky-pregenerator-forge": {
+      "export": false
+    },
+    "recipe-essentials-forge-fabric": {
+      "export": false
+    },
+    "simple-backups": {
+      "export": false
+    }
+  }
+}
