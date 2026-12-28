@@ -1,0 +1,17 @@
+{
+  "globalDirectory": {
+    "root": "C:\\Users\\Ethan_Zeronik\\AppData\\Roaming\\.minecraft"
+  },
+  "enabled": {
+    "shared-resources:shaderpacks": true,
+    "shared-resources:options": false,
+    "shared-resources:servers": false,
+    "shared-resources:saves": true,
+    "shared-resources:schematics": true,
+    "shared-resources:resourcepacks": false,
+    "shared-resources:config": false,
+    "shared-resources:datapacks": true,
+    "shared-resources:screenshots": true,
+    "shared-resources:hotbars": false
+  }
+}
