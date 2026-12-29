@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "biomeswevegone:coconino_meadow",
+  "features": "gamerville:meadow_sunflowers",
+  "step": "vegetal_decoration"
+}

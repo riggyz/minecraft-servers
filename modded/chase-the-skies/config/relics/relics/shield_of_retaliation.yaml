@@ -1,0 +1,137 @@
+abilitiesData:
+    abilities:
+        retaliation:
+            # Base level contribution of this ability to the relic level cap
+            levelContribution: 10
+            # Weight of this ability in the relic level cap
+            levelWeight: 1
+            # Relic level at which the ability becomes unlocked
+            requiredLevel: 0
+            stats:
+                window:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 0.75
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 0.5
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:multiplicative_base
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 1.5
+                miss_damage:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 0.75
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 1.0
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:multiplicative_base
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 0.1
+                miss_duration:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 3.5
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 5.0
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:multiplicative_base
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 1.0
+                cooldown:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 1.0
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 1.5
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 0.05
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:multiplicative_base
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 0.25
+                projectile_damage:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 0.5
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 0.25
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:multiplicative_base
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 1.3
+                extension:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 0.75
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 0.5
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 0.05
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:multiplicative_base
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 2.5
+                stun_radius:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 2.5
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 1.0
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:multiplicative_base
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 5.0
+                stun:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 1.0
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 0.5
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:multiplicative_base
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 2.5
+levelingData:
+    # Amount of experience required to level up to relic level 1
+    initialCost: 200.0
+    # Increment in experience required for each subsequent level of the relic
+    step: 400.0
+lootData:
+    # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
+    entries:
+    -   biomes:
+        - .*
+        dimensions:
+        - .*
+        tables:
+        - '[\w]+:chests\/[\w_\/]*(nether|infern|hell|chasm|lava|magma|m[eo]lt|fire|flame|blaze|ember|pyre)[\w_\/]*'
+        - minecraft:chests/ruined_portal
+        weight: 500
+    -   biomes:
+        - .*
+        dimensions:
+        - minecraft:the_nether
+        tables:
+        - '[\w]+:chests\/[\w_\/]*[\w]+[\w_\/]*'
+        weight: 100

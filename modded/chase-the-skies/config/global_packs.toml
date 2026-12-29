@@ -1,0 +1,25 @@
+# Auto Generated, do not touch
+config_version = 4
+enable_system_global_packs = false
+log_pack_ids = false
+
+# Every pack in global_packs/ is always on, as both a datapack and a resource pack.
+# The resource packs below are always on too. Some file names differ between CurseForge and Modrinth, so both are listed.
+[resourcepacks]
+	required = [
+		"global_packs/",
+		"resourcepacks/Computer Craft Recreated v1.3.zip",
+		"resourcepacks/CreateSophBackpacks.zip",
+		"resourcepacks/CreateSophStorage.zip",
+		"resourcepacks/Icon-Xaero-s-1.23.zip",
+		"resourcepacks/Icon Xaero's 1.23.zip",
+		"resourcepacks/TerralithBiomesNames.zip",
+		"resourcepacks/TerralithIncendiumNullscapeBiomesNames_2.0.0.zip",
+		"resourcepacks/ComputerCreate.zip",
+	]
+	enable_builtin = []
+
+[datapacks]
+	required = ["global_packs/"]
+	optional = []
+	enable_builtin = []
