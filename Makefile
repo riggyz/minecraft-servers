@@ -17,6 +17,16 @@ add rm update: $(JAR)
 status ls fetch export: $(JAR)
 	$(RUN) $@
 
+-include $(PACK_DIR)/pack.mk
+
+.PHONY: $(GLOBAL_PACKS)
+
+export: $(GLOBAL_PACKS)
+
+$(GLOBAL_PACKS):
+	git -C "$(PACK_DIR)/global_packs/$@" cat-file -e HEAD:pack.mcmeta
+	git -C "$(PACK_DIR)/global_packs/$@" archive --format=zip --output="../$@.zip" HEAD
+
 pakku: $(JAR)
 	$(RUN) $(CMD)
 

@@ -27,6 +27,7 @@ Distant Horizons stutters less with these, set in your launcher:
 `-XX:+UseZGC -XX:+ZGenerational`
 
 ## Credits
+- Anti Enderman Grief and Player Head Drops by Vanilla Tweaks: https://vanillatweaks.net/
 - Create: Molten Vents by Apothicon02: https://modrinth.com/mod/create-molten-vents (the custom vents are adapted from it, MIT license)
 - Create: The Factory Must Grow by DrMangoTea: https://modrinth.com/mod/create-tfmg (stone art in the custom vents)
 - CC: Tweaked by SquidDev: https://modrinth.com/mod/cc-tweaked (the CurseForge build uses the port uploaded by Nikinattor)
