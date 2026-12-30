@@ -310,12 +310,12 @@
 	/**
 	 * Toggle the visibility of EMI.
 	 */
-	toggle-visibility: "ctrl key.keyboard.o";
+	toggle-visibility: "key.keyboard.unknown";
 
 	/**
 	 * Focuses the search bar.
 	 */
-	focus-search: "ctrl key.keyboard.f";
+	focus-search: "key.keyboard.unknown";
 
 	/**
 	 * Clears the search bar.
@@ -405,17 +405,17 @@
 	/**
 	 * Cheat in one of an item into the inventory.
 	 */
-	cheat-one-to-inventory: "ctrl key.mouse.right";
+	cheat-one-to-inventory: "key.keyboard.unknown";
 
 	/**
 	 * Cheat in a stack of an item into the inventory.
 	 */
-	cheat-stack-to-inventory: "ctrl key.mouse.left";
+	cheat-stack-to-inventory: "key.keyboard.unknown";
 
 	/**
 	 * Cheat in one of an item into the cursor.
 	 */
-	cheat-one-to-cursor: "ctrl key.mouse.middle";
+	cheat-one-to-cursor: "key.keyboard.unknown";
 
 	/**
 	 * Cheat in a stack of an item into the cursor.
@@ -435,12 +435,12 @@
 	/**
 	 * In edit mode, hide the hovered stack
 	 */
-	hide-stack: "ctrl key.mouse.left";
+	hide-stack: "key.keyboard.unknown";
 
 	/**
 	 * In edit mode, hide stacks with the hovered stack's id
 	 */
-	hide-stack-by-id: "ctrl shift key.mouse.left";
+	hide-stack-by-id: "key.keyboard.unknown";
 }
 
 #dev {
