@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:remove_features",
-  "biomes": "biomeswevegone:coconino_meadow",
-  "features": "minecraft:patch_sunflower",
-  "steps": "vegetal_decoration"
-}

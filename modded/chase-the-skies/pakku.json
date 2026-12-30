@@ -1,13 +1,12 @@
 {
   "name": "Gamerville Chase the Skies",
-  "version": "0.1.0",
-  "description": "A Create modpack built around airships and exploration.",
+  "version": "0.2.0",
+  "description": "Full steam ahead... into the sky! Continuation of the Gamerville packs with the Create Aeronautics",
   "author": "Riggyz",
   "overrides": [
     "config",
     "configureddefaults",
-    "global_packs",
-    "moonlight-global-datapacks"
+    "global_packs/gamerville-compat-tweaks.zip"
   ],
   "export_server_side_projects_to_client": true
 }

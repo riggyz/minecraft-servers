@@ -3,6 +3,7 @@
 /resourcepacks/
 /shaderpacks/*.zip
 /build/
+/global_packs/*.zip
 
 # Packs that Pakku cannot download live in .pakku/client-overrides/.
 # "pakku fetch" deletes any other zip from the folders above.

@@ -20,6 +20,6 @@ log_pack_ids = false
 	enable_builtin = []
 
 [datapacks]
-	required = ["global_packs/"]
+	required = ["global_packs/", "datapacks/"]
 	optional = []
 	enable_builtin = []
